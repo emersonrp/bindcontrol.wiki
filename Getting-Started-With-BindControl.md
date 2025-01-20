@@ -4,7 +4,7 @@ First up, launch the program.
 
 If you downloaded one of the binary releases, you'll just want to double-click on the program at the root of the directory -- `bindcontrol.exe` for Windows, `BindControl.app` for MacOS, or just `bindcontrol` for Linux.  You can also, of course, run the binary from the command line if you like.
 
-If, instead, you cloned the git repository or downloaded a source code archive, it's just as easy -- assuming you have Python and wxPython correctly set up (see the instructions in the [README](https://github.com/emersonrp/bindcontrol/blob/main/README.md) for more info), you should be able to double-click on `BindControl.py` at the top level, or, at the command line, run `python BindControl.py` from inside the bindcontrol directory.
+If, instead, you cloned the git repository or downloaded a source code archive, it's just as easy -- assuming you have Python and wxPython correctly set up (see the [instructions in the README](https://github.com/emersonrp/bindcontrol/blob/main/README.md#running-from-source) for more info), you should be able to double-click on `BindControl.py` at the top level, or, at the command line, run `python BindControl.py` from inside the bindcontrol directory.
 
 BindControl should start up, and present you with the choice to start a new profile, or load an existing one:
 
