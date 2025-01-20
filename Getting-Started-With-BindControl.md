@@ -42,9 +42,7 @@ Got all that?  OK, let's move on to some other general topics before we start di
 
 ## The Preferences Window
 
-Let's make sure a few things are set up correctly before we get to the fun part.
-
-First, let's check the BindControl Preferences dialog.  From the "Profile" menu, select the "Preferences" menu item:
+Let's make sure a few things are set up correctly before we get to the fun part.  From the "Profile" menu, select the "Preferences" menu item:
 
 ![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
 
