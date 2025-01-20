@@ -55,3 +55,21 @@ The "Binds Reset Key" is an important thing to know.  Some of the more complicat
 Each of the other checkboxes and fields on the "General" tab alter the behavior of BindControl in minor ways.  Hovering over the checkboxes and fields will show tooltips with more information, or check the Manual (under the "Help" menu) for more detailed information.  For now, I recommend you leave them set to the defaults.
 
 The other two tabs, "Controller" and "Debug" can be left alone for now.  Check the Manual for more information on what's in there.
+
+Go ahead and hit "OK" to apply any changes you made and close the Preferences Dialog.
+
+## The Button Bar
+
+At the bottom of the main window, you'll see three buttons:
+
+![BC6](https://github.com/user-attachments/assets/b6dc1382-ee20-4fd1-9e11-5ee3962b94ea)
+
+* In the center, the "Write Binds" button is the most important button in BindControl.  Pressing this will write out this Profile's configured keybinds to the appropriate directory, ready to be loaded into the game.  Doing this takes almost no time, and has no downside, so you should feel free to iterate -- tinker with your Profile (save often!), Write Binds, load the binds into the game, test, repeat.  You can do this without even closing the game with judicious use of <kbd>ALT</kbd><kbd>TAB</kbd>.  You'll be poking this button a lot.
+
+* To the left, the "Set Binds Location" button will let you choose the specific directory where BindControl will save this profile's keybinds.  Unless you're doing a lot of fiddling around with directories and Profiles and so forth, you probably will never need to mess with this.
+
+* To the right, the "Delete All Binds" button will clear all of BindControl's files out of the Profile's Bind Location.  This can be useful if you end up disabling some binds that you were previously using and want to keep your Bind Location clean.  BindControl will only delete files that it writes, so if you end up keeping other files in your Binds Location, they *should* be safe, though this might not be the best practice.  In any case, "Delete All Binds" will remove the keybind files, and then a subsequent "Write Binds" will put a fresh copy out there.  You might never use this, but it's there if you want it.
+
+## Moving Ahead
+
+And that's how it works -- you configure your Profile, and then "Write Binds" and load them into the game.  It's a simple workflow, but there's a lot of depth to the things that are possible in the various tabs BindControl has.  Let's go ahead and start looking at each tab.  Feel free to skip over any that don't seem interesting to you.
