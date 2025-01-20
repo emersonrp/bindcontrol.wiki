@@ -10,7 +10,9 @@ BindControl should start up, and present you with the choice to start a new prof
 
 ![BC1](https://github.com/user-attachments/assets/b369acf0-7d65-4b7b-9627-770e9038cbdd)
 
-Assuming you didn't download a Profile from somewhere that you're wanting to use, you'll just want to click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a BindControl "document," a collection of binds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.  Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
+Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a BindControl "document," a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
+
+Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
 
 ![BC2](https://github.com/user-attachments/assets/37630535-a00e-41c3-bd35-39ef54e295c8)
 
@@ -20,7 +22,11 @@ You can see that BindControl has loaded a few default settings, and left many op
 
 Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd>-<kbd>S</kbd> (<kbd>Cmd</kbd>-<kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
-First up, right here on the "General" tab, we have Chat Binds available.  They're preset to the game's defaults, but you can change them here to anything you want.  Let's change one of the binds, just to get a feel for how that works.  Click on the "Start Chat" button, which should currently be labeled "ENTER".  You should see the keybinding dialog pop up, ready for your input:
+## The Keybinding Dialog
+
+First up, right here on the "General" tab, we have Chat Binds available.  They're preset to the game's defaults, but you can change them here to anything you want.
+
+Let's change one of the binds, just to get a feel for how that works.  Click on the "Start Chat" button, which should currently be labeled "ENTER".  You should see the keybinding dialog pop up, ready for your input:
 
 ![BC4](https://github.com/user-attachments/assets/cbd6a03f-567a-453d-b087-b9d914d8399a)
 
