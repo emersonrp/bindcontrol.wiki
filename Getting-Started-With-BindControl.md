@@ -20,7 +20,7 @@ You can see that BindControl has loaded a few default settings, and left many op
 
 ![BC3](https://github.com/user-attachments/assets/72120f7a-7fba-40f5-93ef-b08e692f1438)
 
-Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd>-<kbd>S</kbd> (<kbd>Cmd</kbd>-<kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
+Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd><kbd>S</kbd> (<kbd>Cmd</kbd><kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
 ## The Keybinding Dialog
 
@@ -38,3 +38,22 @@ Once you are ready to move on, hit the <kbd>DEL</kbd> key, and click the "OK" bu
 This is the core of BindControl's functionality -- selecting keyboard, mouse, and controller inputs to bind to various in-game functions.  The rest of the program has to do with creating interesting and powerful things to bind to.
 
 Got all that?  OK, let's move on to some other general topics before we start digging into the meat of what BindControl can do.
+
+
+## The Preferences Window
+
+Let's make sure a few things are set up correctly before we get to the fun part.
+
+First, let's check the BindControl Preferences dialog.  From the "Profile" menu, select the "Preferences" menu item:
+
+![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
+
+The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, C:\Games\Homecoming, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
+
+The "Base Binds Directory" field selects where BindControl is going to write your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  For this reason, keybinds are often kept at C:\coh\.  Another, slightly less optimal place, might be C:\Games\binds\.  Pick any place that suits you, but know that if you store the keybinds at C:\Users\username\Games\Homecoming\keybinds\ or something, you'll end up with frustrating errors later when using some of BindControl's features.
+
+The "Binds Reset Key" is an important thing to know.  Some of the more complicated features of BindControl, like the Speed on Demand binds, do a lot of heavy lifting behind the scenes on every keypress.  Sometimes because of network lag or CPU spikes or other ephemera, the keybinds can get into a confused state.  The Binds Reset Key will reset all of the keybinds to a known-good state, and stop all movement.  <kbd>CTRL</kbd><kbd>R</kbd> is the default.
+
+Each of the other checkboxes and fields on the "General" tab alter the behavior of BindControl in minor ways.  Hovering over the checkboxes and fields will show tooltips with more information, or check the Manual (under the "Help" menu) for more detailed information.  For now, I recommend you leave them set to the defaults.
+
+The other two tabs, "Controller" and "Debug" can be left alone for now.  Check the Manual for more information on what's in there.
