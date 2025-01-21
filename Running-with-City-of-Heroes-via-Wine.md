@@ -18,9 +18,9 @@ Additionally, once you've found your Homecoming installation, you can fix up the
 
 If you're having trouble finding your Homecoming installation, here are a few places to try, but this list is far from comprehensive:
 
-| Installer | Possible Path |
-| --- | --- |
-| Homecoming Installer on MacOS | `Macintosh HD/Applications/coh/` |
-| Lutris on Linux |  `$HOME/Games/Homecoming` |
+| Installer | Possible Path | Notes |
+| --- | --- | --- |
+| Homecoming Installer on MacOS | `Macintosh HD/Applications/coh/` | |
+| Lutris on Linux |  `$HOME/Games/Homecoming` | Right-click on the game in Lutris, and select "Configure".<br>The path will be found in the "Game Options" tab. |
 
 And once you have this all set up, you're done -- you shouldn't ever need to touch these preferences again unless you move your City of Heroes installation.
