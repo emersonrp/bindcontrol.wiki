@@ -102,5 +102,5 @@ And that's how it works -- you configure your Profile, and then "Write Binds" an
 * Custom Binds _(coming soon)_
 * Movement Powers _(coming soon)_
 * Mastermind _(coming soon)_
-* Inspiration Popper _(coming soon)_
+* [Inspiration Popper](https://github.com/emersonrp/bindcontrol/wiki/Inspiration-Popper)
 * Popmenu Editor _(coming soon)_
