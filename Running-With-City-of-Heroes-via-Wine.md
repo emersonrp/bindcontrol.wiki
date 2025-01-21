@@ -12,9 +12,9 @@ When running via Wine, the "In-Game Binds Directory" needs to be set to the Wind
 
 The "Base Binds Directory" should be set to the host machine's path that corresponds to the path set in the "In-Game Binds Directory" field.  As you can see in the screenshot, on my machine, this corresponds to /home/emerson/.wine/drive_c/coh/ -- the "coh" directory at the root of the "C: drive" that Wine uses when running programs.
 
-You'll need to work out where your City of Heroes install is -- the Homecoming installer and Island Rum and Tequila and Lutris and so forth all put things in different places, but you're going to want to find the "drive_c" directory corresponding to your install, and then (assuming you kept the default), point the "Base Binds Directory" at a "coh/" subdirectory of drive_c, possibly creating it by hand just to be sure.
+You'll need to work out where your City of Heroes install is -- the Homecoming installer and Island Rum and Tequila and Lutris and so forth all put things in different places, but you're going to want to find the "drive_c" directory corresponding to your install, and then (assuming you kept the default), point the "Base Binds Directory" at a "coh/" subdirectory of drive_c.  You might go ahead and create the "coh/" directory by hand, at this point, just to be sure.
 
-Additionally, once you've found your Homecoming installation, you can fix up the "Game Directory" field at the top of the dialog, which is probably highlighted in red, assuming you haven't done this exercise before.  Point it at the directory where Homecoming itself is installed.
+Additionally, once you've found your Homecoming installation, you can fix up the "Game Directory" field at the top of the dialog, which is probably highlighted in red, assuming you haven't done this exercise before.  Point it at the directory where Homecoming itself is installed.  Note that this is not the Windows / Wine path, but the path on the host machine.
 
 If you're having trouble finding your Homecoming installation, here are a few places to try, but this list is far from comprehensive:
 
