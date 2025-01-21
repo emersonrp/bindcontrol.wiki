@@ -1,0 +1,24 @@
+If you're using BindControl on MacOS or Linux, the assumption is that you're running City of Heroes via Wine, whether that be via the built-in Wine support for the MacOS Homecoming lanucher, or using something like Island Rum or Lutris.  In any case, we're going to assume for now that you have the game installed and working already -- this is just instructions for how to integrate BindControl with your existing Wine-powered City of Heroes install.
+
+As you probably understand, filesystem paths from inside Wine are relative to a "C: drive" located in a directory somewhere on the host machine.  BindControl will need to know where this "C: drive" is, in order to write the bind files someplace that City of Heroes via Wine can find them.
+
+Let's take a look at the Preferences dialog:
+
+![image](https://github.com/user-attachments/assets/de5c5358-0a23-40bc-abcd-992bbf486777)
+
+If you got here from the "Getting Started" guide, you'll notice that the Preferences dialog is different from the Windows version.  It has an additional field, **In-Game Binds Directory**.  Let's discuss the difference between that field and the **Base Binds Directory**.
+
+When running via Wine, the **In-Game Binds Directory** needs to be set to the Windows path, inside Wine, where you want your bindfiles to live.  The default is C:\coh\ and you are strongly encouraged to keep that default.  Keeping that path as short as possible will avoid many frustrating problems later on when working with more advanced features of BindControl, and C:\coh\ is about as short as can sanely be achieved.
+
+The **Base Binds Directory** should be set to the host machine's path that corresponds to the path set in the **In-Game Binds Directory** field.  As you can see in the screenshot, on my machine, this corresponds to /home/emerson/.wine/drive_c/coh/ -- the "coh" directory at the root of the "C: drive" that Wine uses when running programs.
+
+You'll need to work out where your City of Heroes install is -- the Homecoming installer and Island Rum and Tequila and Lutris and so forth all put things in different places, but you're going to want to find the "drive_c" directory corresponding to your install, and then (assuming you kept the default), point the **Base Binds Directory** at a "coh" subdirectory of drive_c, possibly creating it by hand just to be sure.
+
+Additionally, once you've found your Homecoming installation, you can fix up the **Game Directory** field at the top of the dialog, which is probably highlighted in red, assuming you haven't done this exercise before.
+
+If you're having trouble finding your Homecoming installation, here are a few places to try, but this list is far from comprehensive:
+
+| Installer | Path |
+| --- | --- |
+| Homecoming Installer on MacOS | Macintosh HD/Applications/coh/ |
+| Lutris on Linux |  $HOME/Games/Homecoming |
