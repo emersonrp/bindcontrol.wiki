@@ -22,6 +22,27 @@ You can see that BindControl has loaded a few default settings, and left many op
 
 Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd><kbd>S</kbd> (<kbd>Cmd</kbd><kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
+
+## The Preferences Window
+
+Let's start out by checking a couple of things we want set up correctly from the get-go.  From the "Profile" menu, select the "Preferences" menu item:
+
+![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
+
+The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, C:\Games\Homecoming, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
+
+The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  For this reason, the default location is C:\coh\.  You can pick any place that suits you, but know that if you store the keybinds at C:\Users\username\Games\Homecoming\keybinds\ or something, you'll end up with frustrating errors later when using some of BindControl's features.
+
+(**MacOS and Linux Users**:  You're going to see an extra field here, "In-Game Binds Directory" -- this has to do with running City of Heroes via Wine, and you should check out [the instructions for that](Running-With-City-of-Heroes-via-Wine) before moving on.)
+
+The "Binds Reset Key" is an important thing to know.  Some of the more complicated features of BindControl, like the Speed on Demand binds, do a lot of heavy lifting behind the scenes on every keypress.  Sometimes because of network lag or CPU spikes or other ephemera, the keybinds can get into a confused state.  The Binds Reset Key will reset all of the keybinds to a known-good state, and stop all movement.  Additionally, it can be used to load a newly-written set of keybinds without needing to copy and paste.  <kbd>CTRL</kbd><kbd>R</kbd> is the default.
+
+Each of the other checkboxes and fields on the "General" tab alter the behavior of BindControl in minor ways.  Hovering over the checkboxes and fields will show tooltips with more information, or check the Manual (under the "Help" menu) for more detailed information.  For now, I recommend you leave them set to the defaults.
+
+The other two tabs, "Controller" and "Debug" can be left alone for now.  Check the Manual for more information on what's in there.
+
+Go ahead and hit "OK" to apply any changes you made and close the Preferences Dialog.
+
 ## The Keybinding Dialog
 
 First up, right here on the "General" tab, we have Chat Binds available.  They're preset to the game's defaults, but you can change them here to anything you want.
@@ -55,7 +76,7 @@ Let's go ahead and try out our new <kbd>DEL</kbd> chat bind!  Click the "Write B
 
 ![BCWriteBinds](https://github.com/user-attachments/assets/24588d74-bcb9-45f3-b668-5f8e1b212787)
 
-As you can see, the dialog lets you know that if you're updating an existing set of keybinds, you can use the Binds Reset Key (which we'll encounter later).  This is a new set of keybinds, though, so you need to install them first.  The text field in the middle contains the text you need to paste into the chat window in the game to install the binds.  You can click the tiny button to the right of it to copy the text to the clipboard, or just select and copy it manually.
+As you can see, the dialog mentions that if you're updating an existing set of keybinds, you can use the Binds Reset Key.  This is a new set of keybinds, though, so you need to install them first.  The text field in the middle contains the text you need to paste into the chat window in the game to install the binds.  You can click the tiny button to the right of it to copy the text to the clipboard, or just select and copy it manually.
 
 Leave this dialog open in case you need to come back to it, and start the game, if it's not already running.  Log into the character you want to install these binds for, click in the chat field, paste in the command, and hit <kbd>ENTER</kbd>.
 
@@ -72,27 +93,6 @@ If it didn't work, go back over the steps above, making sure that the "Start Cha
 **Congratulations!**  You've created and loaded a keybind set, and you're ready to start tinkering more.  As we read on, we'll look at various tabs, dialogs, and other functions of BindControl in greater depth.
 
 If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd> to get us back to where we started, and Write Binds and reload them into the game.  Note that now that you've installed the keybind set once, you can just use the Binds Reset Key (<kbd>CTRL</kbd><kbd>R</kbd> by default) to reload the file, instead of needing to paste the text into the chat window.  Note that with judicious use of <kbd>ALT</kbd><kbd>TAB</kbd> you can iterate on your keybinds quickly, testing them as you go, without closing either BindControl or the game.
-
-Before we get deeper into the more advanced functions of BindControl, let's visit the Preferences Window to make sure you have a few things set correctly.
-
-## The Preferences Window
-
-From the "Profile" menu, select the "Preferences" menu item:
-
-![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
-
-The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, C:\Games\Homecoming, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
-
-The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  For this reason, the default location is C:\coh\.  You can pick any place that suits you, but know that if you store the keybinds at C:\Users\username\Games\Homecoming\keybinds\ or something, you'll end up with frustrating errors later when using some of BindControl's features.  Since we've written a set of binds earlier, it's probably at C:\coh\ already.  If this doesn't suit you, you can delete the files there and start over once you've set this.
-
-The "Binds Reset Key" is an important thing to know.  Some of the more complicated features of BindControl, like the Speed on Demand binds, do a lot of heavy lifting behind the scenes on every keypress.  Sometimes because of network lag or CPU spikes or other ephemera, the keybinds can get into a confused state.  The Binds Reset Key will reset all of the keybinds to a known-good state, and stop all movement.  Additionally, it can be used to load a newly-written set of keybinds without needing to copy and paste.  <kbd>CTRL</kbd><kbd>R</kbd> is the default.
-
-Each of the other checkboxes and fields on the "General" tab alter the behavior of BindControl in minor ways.  Hovering over the checkboxes and fields will show tooltips with more information, or check the Manual (under the "Help" menu) for more detailed information.  For now, I recommend you leave them set to the defaults.
-
-The other two tabs, "Controller" and "Debug" can be left alone for now.  Check the Manual for more information on what's in there.
-
-Go ahead and hit "OK" to apply any changes you made and close the Preferences Dialog.
-
 
 ## Moving Ahead
 
