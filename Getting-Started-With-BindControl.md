@@ -33,7 +33,7 @@ The top two entries have to do with your Homecoming installation.  If your game 
 
 The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  For this reason, the default location is C:\coh\.  You can pick any place that suits you, but know that if you store the keybinds at C:\Users\username\Games\Homecoming\keybinds\ or something, you'll end up with frustrating errors later when using some of BindControl's features.
 
-(**MacOS and Linux Users**:  You're going to see an extra field here, "In-Game Binds Directory" -- this has to do with running City of Heroes via Wine, and you should check out [the instructions for that](Running-With-City-of-Heroes-via-Wine) before moving on.)
+(**MacOS and Linux Users**:  You're going to see an extra field here, "In-Game Binds Directory" -- this has to do with running City of Heroes via Wine, and you should check out [the instructions for that](Running-with-City-of-Heroes-via-Wine) before moving on.)
 
 The "Binds Reset Key" is an important thing to know.  Some of the more complicated features of BindControl, like the Speed on Demand binds, do a lot of heavy lifting behind the scenes on every keypress.  Sometimes because of network lag or CPU spikes or other ephemera, the keybinds can get into a confused state.  The Binds Reset Key will reset all of the keybinds to a known-good state, and stop all movement.  Additionally, it can be used to load a newly-written set of keybinds without needing to copy and paste.  <kbd>CTRL</kbd><kbd>R</kbd> is the default.
 
