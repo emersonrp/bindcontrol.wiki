@@ -10,13 +10,13 @@ BindControl should start up, and present you with the choice to start a new prof
 
 ![BC1](https://github.com/user-attachments/assets/b369acf0-7d65-4b7b-9627-770e9038cbdd)
 
-Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a BindControl "document," a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
+Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
 
 Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
 
 ![BC2](https://github.com/user-attachments/assets/37630535-a00e-41c3-bd35-39ef54e295c8)
 
-You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Mastermind Hero, with Beast Mastery and Cold Domination.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately, and if you're a max-level character, you might want to set up your Incarnate Powers.
+You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Mastermind Hero, with Beast Mastery and Cold Domination.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately, and if you're a max-level character, set up your Incarnate Powers.
 
 ![BC3](https://github.com/user-attachments/assets/72120f7a-7fba-40f5-93ef-b08e692f1438)
 
@@ -53,12 +53,12 @@ Let's change one of the binds, just to get a feel for how that works.  Click on 
 
 When this dialog has keyboard focus, you can type the key, key combo, mouse click, or controller button/axis you want to bind.  The vagaries of what is and isn't possible to bind are beyond the scope of this "Getting Started" document, but feel free to tinker around with seeing what the dialog will accept.  Nothing will change until you click on the "OK" button, so play around a little.
 
-Once you are ready to move on, hit the <kbd>DEL</kbd> key, and click the "OK" button.  You should see that the "Start Chat" button is now showing "DELETE" is selected.  This probably isn't what you want in the long run, but we're going to go ahead and load it into the game, in a little while, and show that it's working.
+Once you are ready to move on, hit the <kbd>DEL</kbd> key, and click the "OK" button.  You should see that the "Start Chat" button is now showing "DELETE".  This probably isn't what you want in the long run, but we're going to load it into the game just to show that it's working.
 
 
 This is the core of BindControl's functionality -- selecting keyboard, mouse, and controller inputs to bind to various in-game functions.  The rest of the program has to do with creating interesting and powerful things to bind to.
 
-Got all that?  OK, let's move on to some other general topics before we start digging into the meat of what BindControl can do.
+Got all that?  OK, let's try it out -- we're going to write out this new keyboard bind, and apply it to the game.  Read on!
 
 ## The Button Bar
 
@@ -76,7 +76,7 @@ Let's go ahead and try out our new <kbd>DEL</kbd> chat bind!  Click the "Write B
 
 ![BCWriteBinds](https://github.com/user-attachments/assets/24588d74-bcb9-45f3-b668-5f8e1b212787)
 
-As you can see, the dialog mentions that if you're updating an existing set of keybinds, you can use the Binds Reset Key.  This is a new set of keybinds, though, so you need to install them first.  The text field in the middle contains the text you need to paste into the chat window in the game to install the binds.  You can click the tiny button to the right of it to copy the text to the clipboard, or just select and copy it manually.
+As you can see, if you're updating an existing set of keybinds, you can use the Binds Reset Key.  This is a new set of keybinds, though, so you need to install them first.  The text field in the middle contains the text you need to paste into the chat window in the game.  You can click the tiny button to the right of it to copy the text to the clipboard, or just select and copy it manually.
 
 Leave this dialog open in case you need to come back to it, and start the game, if it's not already running.  Log into the character you want to install these binds for, click in the chat field, paste in the command, and hit <kbd>ENTER</kbd>.
 
@@ -92,7 +92,7 @@ If it didn't work, go back over the steps above, making sure that the "Start Cha
 
 **Congratulations!**  You've created and loaded a keybind set, and you're ready to start tinkering more.  As we read on, we'll look at various tabs, dialogs, and other functions of BindControl in greater depth.
 
-If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd> to get us back to where we started, and Write Binds and reload them into the game.  Note that now that you've installed the keybind set once, you can just use the Binds Reset Key (<kbd>CTRL</kbd><kbd>R</kbd> by default) to reload the file, instead of needing to paste the text into the chat window.  Note that with judicious use of <kbd>ALT</kbd><kbd>TAB</kbd> you can iterate on your keybinds quickly, testing them as you go, without closing either BindControl or the game.
+If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd> to get us back to where we started, and Write Binds and reload them into the game.  Note that now that you've installed the keybind set once, you can just use the Binds Reset Key (<kbd>CTRL</kbd><kbd>R</kbd> by default) to reload the file, instead of needing to paste the text into the chat window.  With judicious use of <kbd>ALT</kbd><kbd>TAB</kbd> you can iterate on your keybinds quickly, testing them as you go, without closing either BindControl or the game.
 
 ## Moving Ahead
 
