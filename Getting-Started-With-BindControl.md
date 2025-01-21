@@ -98,7 +98,7 @@ Go ahead and hit "OK" to apply any changes you made and close the Preferences Di
 
 And that's how it works -- you configure your Profile, and then "Write Binds" and load them into the game.  It's a simple workflow, but there's a lot of depth to the things that are possible in the various tabs BindControl has.  Let's go ahead and start looking at each tab.  Feel free to skip over any that don't seem interesting to you.
 
-* Gameplay _(coming soon)_
+* [Gameplay](https://github.com/emersonrp/bindcontrol/wiki/Gameplay)
 * Custom Binds _(coming soon)_
 * Movement Powers _(coming soon)_
 * Mastermind _(coming soon)_
