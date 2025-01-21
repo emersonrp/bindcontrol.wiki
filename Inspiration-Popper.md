@@ -38,4 +38,4 @@ The Single / Dual / Team / Dual Team tabs will display further keybind buttons f
 
 ![image](https://github.com/user-attachments/assets/b9809139-dd73-43a2-9380-7218c42a7fb0)
 
-The rows of keybinds are fairly self-explanatory.  There's a keybind button to select the key you'd like bound.  To the right, you can customize the chat bubble colors for that key by clicking on one of the colored squares.  At the far-right, the "Example Text" displays approximately what the chat bubble coloration will look like in-game.  As mentioned before, the "Color-coded" button in the Options section will revert all chat colors to the default by-inspiration-type color scheme.
+The rows of keybinds are fairly self-explanatory.  There's a keybind button to select the key you'd like bound.  To the right, you can customize the chat bubble colors for that key by clicking on the colored squares.  At the far-right, the "Example Text" displays approximately what the chat bubble coloration will look like in-game.  As mentioned before, the "Color-coded" button in the Options section will revert all chat colors to the default by-inspiration-type color scheme.
