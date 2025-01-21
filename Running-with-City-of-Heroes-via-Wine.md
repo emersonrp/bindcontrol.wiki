@@ -20,7 +20,8 @@ If you're having trouble finding your Homecoming installation, here are a few pl
 
 | Installer | Possible Path | Notes |
 | --- | --- | --- |
-| Homecoming Installer on MacOS | <pre>Macintosh HD/Applications/coh/</pre> | This is the correct location for the "LaunchCat" installer that seems to be the current Homecoming MacOS offering. |
-| Lutris on Linux |  <pre>$HOME/Games/Homecoming</pre> | Right-click on the game in Lutris, and select "Configure".  The path will be found in the "Game Options" tab. |
+| Homecoming Installer - MacOS | <pre>Macintosh HD/Applications/coh/</pre> | This is the correct location for the "LaunchCat" installer that seems to be the current Homecoming MacOS offering. |
+| Lutris - Linux |  <pre>$HOME/Games/Homecoming</pre> | Right-click on the game in Lutris, and select "Configure".  The path will be found in the "Game Options" tab. |
+| Island Rum - Linux | <pre>/usr/local/games/coh/</pre> | |
 
 And once you have this all set up, you're done -- you shouldn't ever need to touch these preferences again unless you move your City of Heroes installation.
