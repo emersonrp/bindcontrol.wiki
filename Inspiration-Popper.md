@@ -4,6 +4,8 @@ The Inspiration Popper binds can set up keybinds that will trigger use of a type
 
 There's a lot going on here, so let's break it down one section at a time.
 
+## Use Order
+
 ![image](https://github.com/user-attachments/assets/66de0c77-43b2-4533-940b-65db00f69f7c)
 
 The "Use Order" section enables using the binds for Largest-First and/or Smallest-First.
@@ -13,6 +15,8 @@ As an example, you can see in the top screenshot that Grarr has <kbd>SHIFT</kbd>
 The "Small Inspirations First" keys will do the same thing, except in the opposite order -- it will try to activate the smallest inspiration first, and keep trying larger ones until it succeeds or fails.
 
 You can enable either or both sets of binds.
+
+## Options
 
 ![image](https://github.com/user-attachments/assets/fbfa5799-6a2a-434a-9855-0769ace8df95)
 
@@ -24,9 +28,13 @@ The "Options" section has a couple of options that affect the behavior of all of
 
 The chat colors can be customized per-key, as we'll see shortly.  If you want to get back to the default color coding, the "Color-coded" button will reset all of the chat colors.
 
+## Dual / Team Tabs
+
 ![image](https://github.com/user-attachments/assets/5812796d-b0bf-468a-920a-d290defe70cf)
 
 The Single / Dual / Team / Dual Team tabs will display further keybind buttons for using the rarer dual and team inspirations.  It's in principle possible to have 44 different keybinds devoted to the Inspiration Popper to activate various types and classes of inspirations.  You probably won't end up using them all, but they're all there in case you want to use at least some of them.
+
+## Keybind Rows
 
 ![image](https://github.com/user-attachments/assets/b9809139-dd73-43a2-9380-7218c42a7fb0)
 
