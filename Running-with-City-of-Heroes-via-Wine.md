@@ -1,4 +1,4 @@
-If you're using BindControl on MacOS or Linux, the assumption is that you're running City of Heroes via Wine, whether that be via the MacOS Homecoming launcher, or using something like Island Rum or Lutris.  In any case, we're going to assume for now that you have the game installed and working already -- this is just instructions for how to integrate BindControl with your existing Wine-powered City of Heroes install.
+If you're using BindControl on MacOS or Linux, you're running City of Heroes via Wine, whether that be via the MacOS Homecoming launcher, or using something like Island Rum or Lutris.  In any case, we're going to assume for now that you have the game installed and working already -- this is just instructions for how to integrate BindControl with your existing Wine-powered City of Heroes install.
 
 As you probably understand, filesystem paths from inside Wine are relative to a "C: drive" located in a directory somewhere on the host machine.  BindControl will need to know where this "C: drive" is, in order to write the bind files someplace that City of Heroes can find them.
 
