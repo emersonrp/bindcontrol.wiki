@@ -6,7 +6,7 @@ Let's take a look at the Preferences dialog:
 
 ![image](https://github.com/user-attachments/assets/de5c5358-0a23-40bc-abcd-992bbf486777)
 
-If you got here from the "Getting Started" guide, you'll notice that the Preferences dialog is different from the Windows version.  It has an additional field, **In-Game Binds Directory**.  Let's discuss the difference between that field and the **Base Binds Directory**.
+If you got here from the "Getting Started" guide, you'll notice that the Preferences dialog is different from the Windows version.  It has an additional field, "In-Game Binds Directory".  Let's discuss the difference between that field and the "Base Binds Directory".
 
 When running via Wine, the "In-Game Binds Directory" needs to be set to the Windows path, inside Wine, where you want your bindfiles to live.  The default is C:\coh\ and you are strongly encouraged to keep that default.  Keeping that path as short as possible will avoid many frustrating problems later on when working with more advanced features of BindControl, and C:\coh\ is about as short as can sanely be achieved.
 
