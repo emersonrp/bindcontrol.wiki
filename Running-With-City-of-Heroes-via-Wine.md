@@ -18,7 +18,7 @@ Additionally, once you've found your Homecoming installation, you can fix up the
 
 If you're having trouble finding your Homecoming installation, here are a few places to try, but this list is far from comprehensive:
 
-| Installer | Path |
+| Installer | Possible Path |
 | --- | --- |
 | Homecoming Installer on MacOS | Macintosh HD/Applications/coh/ |
 | Lutris on Linux |  $HOME/Games/Homecoming |
