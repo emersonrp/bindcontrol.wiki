@@ -92,7 +92,7 @@ If it didn't work, go back over the steps above, making sure that the "Start Cha
 
 **Congratulations!**  You've created and loaded a keybind set, and you're ready to start tinkering more.  As we read on, we'll look at various tabs, dialogs, and other functions of BindControl in greater depth.
 
-If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd> to get us back to where we started, and Write Binds and reload them into the game.  Note that now that you've installed the keybind set once, you can just use the Binds Reset Key (<kbd>CTRL</kbd><kbd>R</kbd> by default) to reload the file, instead of needing to paste the text into the chat window.  With judicious use of <kbd>ALT</kbd><kbd>TAB</kbd> you can iterate on your keybinds quickly, testing them as you go, without closing either BindControl or the game.
+If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd>, Write Binds, and reload them into the game.  Note that now that you've installed the keybind set once, you can just use the Binds Reset Key (<kbd>CTRL</kbd><kbd>R</kbd> by default) to reload the binds.  With judicious use of <kbd>ALT</kbd><kbd>TAB</kbd> you can iterate on your keybinds quickly, testing them as you go, without closing either BindControl or the game.
 
 ## Moving Ahead
 
