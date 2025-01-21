@@ -51,7 +51,7 @@ At the bottom of the main window, you'll see three buttons:
 
 * To the right, the "Delete All Binds" button will clear all of BindControl's files out of the Profile's Binds Location.  This can be useful if you end up disabling some binds that you were previously using and want to keep your Binds Location clean.  BindControl will only delete files that it writes, so if you end up keeping other files in your Binds Location, they *should* be safe, though this might not be the best practice.  In any case, "Delete All Binds" will remove the keybind files, and then a subsequent "Write Binds" will put a fresh copy out there.  You might never use this, but it's there if you want it.
 
-Let's go ahead and try out our new <kbd>DEL</kbd> Chat bind!  Click the "Write Binds" button.  There should be a very fast progress bar, and then you'll see a dialog that looks a lot like this:
+Let's go ahead and try out our new <kbd>DEL</kbd> chat bind!  Click the "Write Binds" button.  There should be a very fast progress bar, and then you'll see a dialog that looks a lot like this:
 
 ![BCWriteBinds](https://github.com/user-attachments/assets/24588d74-bcb9-45f3-b668-5f8e1b212787)
 
