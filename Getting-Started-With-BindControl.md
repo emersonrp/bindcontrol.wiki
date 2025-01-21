@@ -29,9 +29,9 @@ Let's start out by checking a couple of things we want set up correctly from the
 
 ![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
 
-The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, C:\Games\Homecoming, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
+The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, `C:\Games\Homecoming`, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
 
-The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  For this reason, the default location is C:\coh\.  You can pick any place that suits you, but know that if you store the keybinds at C:\Users\username\Games\Homecoming\keybinds\ or something, you'll end up with frustrating errors later when using some of BindControl's features.
+The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  The default location is `C:\coh\`.  You can pick any place, but know that if you choose `C:\Users\username\Games\Homecoming\keybinds\` or something, you'll end up with frustrating errors later when using some of BindControl's features.
 
 (**MacOS and Linux Users**:  You're going to see an extra field here, "In-Game Binds Directory" -- this has to do with running City of Heroes via Wine, and you should check out [the instructions for that](Running-with-City-of-Heroes-via-Wine) before moving on.)
 
