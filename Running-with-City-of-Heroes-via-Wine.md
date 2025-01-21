@@ -4,7 +4,7 @@ As you probably understand, filesystem paths from inside Wine are relative to a 
 
 Let's take a look at the Preferences dialog:
 
-![image](https://github.com/user-attachments/assets/de5c5358-0a23-40bc-abcd-992bbf486777)
+![image](https://github.com/user-attachments/assets/51db1262-9c24-470c-b1c2-cf63755685b6)
 
 If you got here from the "Getting Started" guide, you'll notice that the Preferences dialog is different from the Windows version.  It has an additional field, "In-Game Binds Directory".  Let's discuss the difference between that field and the "Base Binds Directory".
 
