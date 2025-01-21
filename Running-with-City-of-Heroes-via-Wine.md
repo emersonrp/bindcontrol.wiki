@@ -12,7 +12,7 @@ If you got here from the "Getting Started" guide, you'll notice that the Prefere
 
 * **Base Binds Directory**: this should be set to the host machine's path that corresponds to the path in the "In-Game Binds Directory" field.  As you can see in the screenshot, on my machine this is `/home/emerson/.wine/drive_c/coh/` -- the `coh/` directory at the root of the "C: drive" that Wine uses when running programs.
 
-You'll need to work out where your City of Heroes install is -- the Homecoming installer and Island Rum and Tequila and Lutris and so forth all put things in different places, but you want to find the `drive_c/` directory for your install, and then (assuming you kept the default), point the "Base Binds Directory" at a `coh/` subdirectory of `drive_c/`.  You might need to create the `coh/` directory by hand first.
+You'll need to work out where your City of Heroes install is -- the Homecoming installer and Island Rum and Tequila and Lutris and so forth all put things in different places, but you want to find the `drive_c/` directory for your install, and then (assuming you kept the default In-Game directory), point the "Base Binds Directory" at `drive_c/coh/`.  You might need to create the `coh/` directory by hand first.
 
 Additionally, once you've found your Homecoming installation, you can fix up the "Game Directory" field at the top of the dialog, which is probably highlighted in red, assuming you haven't done this exercise before.  Point it at the directory where Homecoming itself is installed.  Note that this is not the Windows/Wine path, but the path on the host machine.
 
