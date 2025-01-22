@@ -18,7 +18,11 @@ _(**NOTE**:  if you didn't come here from the [Getting Started with BindControl]
 
 This is the list of menus that are installed to your game directory.  Unless you've worked with popmenus before, this list is likely to be empty.
 
-Nonetheless, let's look at a few things about it.  As you can see in the screenshot, all of the menus are listed in _italics_.  This indicates that BindControl has not yet loaded the menu into the editor.  Click on any menu item to load the menu.  For very large menus, this might take a little while.<sup id="a1">[1](#f1)</sup>
+Nonetheless, let's look at a few things about it.
+
+You can see in the screenshot each menu is listed in _italics_.  This indicates that BindControl has not yet loaded the menu into the editor.  Click on any menu item to load the menu.  For very large menus, this might take a little while.
+
+As we'll see later, any menu in **bold** text contains unsaved changes.
 
 ## Menu List Buttons
 
@@ -32,4 +36,3 @@ Nonetheless, let's look at a few things about it.  As you can see in the screens
 
 
 <hr>
-<small><b id="f1">1</b>: There exist out "in the wild" some menus that are fantastically large, with tens of thousands of nested menu items.  Because of limitations imposed by Windows, BindControl would freeze or crash if you tried to import these.  Accordingly, BindControl will warn if you try to load a menu that's too large.  You can go ahead and try to load it at that point, but you're not likely to be delighted by the results.</small>
