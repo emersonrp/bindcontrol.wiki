@@ -26,9 +26,9 @@ As we'll see later, any menu in **bold** text contains unsaved changes.
 
 ![image](https://github.com/user-attachments/assets/6c1c59ff-6448-4bd0-817a-9a851811cba4)
 
-* **Create New Menu**:  start a new popmenu from scratch.  The editor will ask you for a name for the new popmenu.  Once you've given it the name, it will put the menu into the Menu List and select it for editing.
-* **Import Menu File to Game Dir**:  install a new popmenu from a menu file.  You can find menu files in various forums and fan sites.
-* **Delete Menu from Game Dir**:  delete a popmenu.  This will delete the menu from the Menu List and from the game directory.  If you want to reinstall it, you'll need to re-import it.
+* **Create New Menu**:  this will start a new popmenu from scratch.  The editor will ask you for a name for the new popmenu.  Once you've given it the name, it will put the menu into the Menu List and select it for editing.
+* **Import Menu File to Game Dir**:  this will install a new popmenu from a menu file.  You can find menu files in various forums and fan sites.
+* **Delete Menu from Game Dir**:  this will delete a popmenu from the Menu List and from the game directory.  This can't be undone -- if you want to reinstall it, you'll need to re-import it or rebuild it from scratch.  Be careful!
 
 
 
