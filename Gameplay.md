@@ -42,4 +42,11 @@ Finally, the "Reset Team Rotation" key will return the binds to thinking you are
 
 ## Helpful Binds
 
-This section features a grab-bag of a few interesting things you might want to bind a key to.  They're all pretty self-explanatory.
+![image](https://github.com/user-attachments/assets/aeb44049-2fbe-4d50-9bc6-3d71a356d80d)
+
+This section features a grab-bag of a few interesting things you might want to bind a key to.
+
+* Quit to Desktop:  closes the game completely and immediately, without confirmation.
+* Invite target to group:  sends an /invite to whomever you have targeted.
+* Toggle FPS Display:  turns on and off the in-game FPS display.
+* Toggle Netgraph Display:  turns on and off the in-game Netgraph display.
