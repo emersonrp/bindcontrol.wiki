@@ -16,9 +16,7 @@ _(**NOTE**:  if you didn't come here from the [Getting Started with BindControl]
 
 ![image](https://github.com/user-attachments/assets/1c51bbf7-c137-4162-93ca-b3f633a3482f)
 
-This is the list of menus that are installed to your game directory.  Unless you've worked with popmenus before, this list is likely to be empty.
-
-Nonetheless, let's look at a few things about it.
+This is the list of menus that are installed to your game directory.  Unless you've worked with popmenus before, this list is likely to be empty.  Nonetheless, let's look at a few things about the list for future reference.
 
 You can see in the screenshot each menu is listed in _italics_.  This indicates that BindControl has not yet loaded the menu into the editor.  Click on any menu item to load the menu.  For very large menus, this might take a little while.
 
