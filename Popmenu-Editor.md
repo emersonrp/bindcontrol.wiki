@@ -6,7 +6,7 @@ Many sophisticated and helpful popmenus exist out in the wild and can be found b
 
 Let's take a look at the editor:
 
-![image](https://github.com/user-attachments/assets/90a8fe14-9b85-4c4b-8d99-0cd01527169d)
+![image](https://github.com/user-attachments/assets/45c3dd39-7e29-40a5-b820-228ac09cc31f)
 
 As you can see, the editor contains a basic set of instructions for use, but we're going to get more deeply into it here.  Let's look at the various parts of the editor.
 
@@ -14,7 +14,7 @@ _(**NOTE**:  if you didn't come here from the [Getting Started with BindControl]
 
 ## Menu List
 
-![image](https://github.com/user-attachments/assets/1c51bbf7-c137-4162-93ca-b3f633a3482f)
+![image](https://github.com/user-attachments/assets/80911e3b-6fb9-47ce-ac18-880be2cded10)
 
 This is the list of menus that are installed to your game directory.  Unless you've worked with popmenus before, this list is likely to be empty.  Nonetheless, let's look at a few things about the list for future reference.
 
@@ -30,7 +30,14 @@ As we'll see later, any menu in **bold** text contains unsaved changes.
 * **Import Menu File to Game Dir**:  this will install a new popmenu from a menu file.  You can find menu files in various forums and fan sites.
 * **Delete Menu from Game Dir**:  this will delete a popmenu from the Menu List and from the game directory.  This can't be undone -- if you want to reinstall it, you'll need to re-import it or rebuild it from scratch.  Be careful!
 
+## Popmenu Buttons
 
+![image](https://github.com/user-attachments/assets/d2d1cf2c-2225-4f9d-9c1e-4b017b1253b5)
 
+You can see in the above screenshot that we've clicked on the "BadgeList" popmenu, in the list on the left, and so now it's loaded into the editor.  Up top you can see three buttons:
 
-<hr>
+* **Test "BadgeList"**:  this will pop up the editable popmenu.  We're going to get to that in a moment when we discuss actually editing menus.
+* **Write Menu**:  this will write the current state of the menu back to the file in the game directory, ready to be used in-game.  This will overwrite the existing file.
+* **Generate Macro**: this will display a short string of text for you to paste into the game, which will create a macro button in a free spot on one of your power trays that will trigger the popmenu:
+
+![image](https://github.com/user-attachments/assets/f929d87a-3062-43c8-a8dd-cbd040193e41)
