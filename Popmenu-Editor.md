@@ -2,7 +2,7 @@ The Popmenu Editor allows you to work with custom [Popup menus](https://homecomi
 
 They can be used to trigger commands, but also have features for enabling and disabling menu items based on certain conditions, such as the availability of a given power, or whether a given badge or accolade has been awarded.  This allows for interesting features like, for instance, an in-game badge collecting checklist.
 
-Many sophisticated and helpful popmenus exist out in the wild and can be found by searching historical and current City of Heroes forums and fansites.
+Many sophisticated and helpful popmenus exist [out in the wild](https://forums.homecomingservers.com/topic/20987-the-consolidated-list-of-popmenus/) and can be found by searching historical and current City of Heroes forums and fansites.
 
 Let's take a look at the editor:
 
