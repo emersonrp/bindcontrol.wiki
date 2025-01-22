@@ -44,7 +44,7 @@ You can see in the above screenshot that we've clicked on the "BadgeList" popmen
 
 ## Editing Popmenus
 
-In order to edit a popmenu, you click on the Test button at the top.  The popmenu will pop up, and you can navigate it just like you would a real one in-game.  Left-clicking on the popmenu entries won't actually do anything, but is harmless.  Here's how it looks when you're exploring a popmenu:
+In order to edit a popmenu, you click on the Test button at the top.  The popmenu will pop up, and you can navigate it just like you would a real one in-game.  Left-clicking on the popmenu items won't actually do anything, but is harmless.  Here's how it looks when you're exploring a popmenu:
 
 ![image](https://github.com/user-attachments/assets/115021ae-a0bb-46af-a8b2-6bb37992d271)
 
