@@ -46,7 +46,7 @@ Finally, the "Reset Team Rotation" key will return the binds to thinking you are
 
 This section features a grab-bag of a few interesting things you might want to bind a key to.
 
-* Quit to Desktop:  closes the game completely and immediately, without confirmation.
-* Invite target to group:  sends an /invite to whomever you have targeted.
-* Toggle FPS Display:  turns on and off the in-game FPS display.
-* Toggle Netgraph Display:  turns on and off the in-game Netgraph display.
+* **Quit to Desktop**:  closes the game completely and immediately, without confirmation.
+* **Invite Target to Group**:  sends an /invite to whomever you have targeted.
+* **Toggle FPS Display**:  turns on and off the in-game FPS display.
+* **Toggle Netgraph Display**:  turns on and off the in-game Netgraph display.
