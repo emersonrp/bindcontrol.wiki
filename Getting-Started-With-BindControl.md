@@ -98,7 +98,7 @@ If you like, go ahead and set the "Start Chat" bind back to <kbd>ENTER</kbd>, Wr
 
 And that's how it works -- you configure your Profile, and then "Write Binds" and load them into the game.  It's a simple workflow, but there's a lot of depth to the things that are possible in the various tabs BindControl has.  Let's go ahead and start looking at each tab.  Feel free to skip over any that don't seem interesting to you.
 
-* General _(coming soon)_
+* [General](https://github.com/emersonrp/bindcontrol/wiki/General)
 * [Gameplay](https://github.com/emersonrp/bindcontrol/wiki/Gameplay)
 * Custom Binds _(coming soon)_
 * Movement Powers _(coming soon)_
