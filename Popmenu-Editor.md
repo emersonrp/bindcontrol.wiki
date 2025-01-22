@@ -54,8 +54,8 @@ At any point, you can right-click on a menu item to pop up a context menu:
 
 Here, the "Apocalyptic" menu entry has been right-clicked, and the context popup will affect it.  On the context menu:
 
-* **Edit**: this will open a small editor dialog, depending on the type of menu entry.
-* **Delete**: this will remove the menu entry completely
+* **Edit**: this will open a small editor dialog, depending on the type of menu item is being edited.
+* **Delete**: this will remove the menu item completely.
 * **Move Up** / **Move Down**: these are for rearranging items within the menu.
 * **Insert**: this will allow you to insert a new menu item after the one you've clicked on.  We'll discuss the various type of menu item next.
 
