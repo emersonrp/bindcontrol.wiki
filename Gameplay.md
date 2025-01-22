@@ -38,7 +38,7 @@ To keep you from needing to count and keep track, the binds will give you feedba
 
 ![image](https://github.com/user-attachments/assets/bd9e3ede-7c6b-477a-bc42-5264ceb46878)
 
-Finally, the "Reset Team Rotation" key will return the binds to thinking you are solo, and in position zero, which is useful when you leave a group or just want to reset the scheme and reconfigure it.
+Finally, the "Reset Team Rotation" key will return the binds to thinking you are solo, and in "No Spot", which is useful when you leave a group or just want to reset the scheme and reconfigure it.
 
 ## Helpful Binds
 
