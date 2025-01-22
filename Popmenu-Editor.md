@@ -41,3 +41,21 @@ You can see in the above screenshot that we've clicked on the "BadgeList" popmen
 * **Generate Macro**: this will display a short string of text for you to paste into the game, which will create a macro button in a free spot on one of your power trays that will trigger the popmenu:
 
 ![image](https://github.com/user-attachments/assets/f929d87a-3062-43c8-a8dd-cbd040193e41)
+
+## Editing Popmenus
+
+In order to edit a popmenu, you click on the Test button at the top.  The popmenu will pop up, and you can navigate it just like you would a real one in-game.  Left-clicking on the popmenu entries won't actually do anything, but is harmless.  Here's how it looks when you're exploring a popmenu:
+
+![image](https://github.com/user-attachments/assets/115021ae-a0bb-46af-a8b2-6bb37992d271)
+
+At any point, you can right-click on a menu item to pop up a context menu:
+
+![image](https://github.com/user-attachments/assets/3b57c26c-06b7-4700-8249-053d9e270d2e)
+
+Here, the "Apocalyptic" menu entry has been right-clicked, and the context popup will affect it.  On the context menu:
+
+* **Edit**: this will open a small editor dialog, depending on the type of menu entry.
+* **Delete**: this will remove the menu entry completely
+* **Move Up** / **Move Down**: these are for rearranging items within the menu.
+* **Insert**: this will allow you to insert a new menu item after the one you've clicked on.  We'll discuss the various type of menu item next.
+
