@@ -52,7 +52,7 @@ At any point, you can right-click on a menu item to pop up a context menu:
 
 ![image](https://github.com/user-attachments/assets/3b57c26c-06b7-4700-8249-053d9e270d2e)
 
-Here, the "Apocalyptic" menu entry has been right-clicked, and the context popup will affect it.  On the context menu:
+Here, the "Apocalyptic" menu item has been right-clicked, and the context popup will affect it.  On the context menu:
 
 * **Edit**: this will open a small editor dialog, depending on the type of menu item is being edited.
 * **Delete**: this will remove the menu item completely.
