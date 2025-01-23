@@ -40,7 +40,7 @@ You can see in the above screenshot that we've clicked on the "BadgeList" popmen
 * **Write Menu**:  this will write the current state of the menu back to the file in the game directory, ready to be used in-game.  This will overwrite the existing file.
 * **Generate Macro**: this will display a short string of text for you to paste into the game, which will create a macro button in a free spot on one of your power trays that will trigger the popmenu:
 
-![image](https://github.com/user-attachments/assets/f929d87a-3062-43c8-a8dd-cbd040193e41)
+![image](https://github.com/user-attachments/assets/17f3795d-dc43-4667-a249-f30a04b4be7c)
 
 ## Editing Popmenus
 
