@@ -120,7 +120,9 @@ Make sense?  Let's look at the remaining fields, which determine whether the Loc
 * **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to look up online.
 * **PowerOwned**: checks whether the character has the named power.  Again, uses the internal power name.
 
-So that's LockedOptions -- a name, one or more conditions describing whether the menu item is enabled or disabled, and optionally an icon and/or a command to be executed.  There's a lot of fiddliness in there about looking up the game's internal names of things but all of these are available online in the Homecoming wiki, among other places.
+At least one condition must be specified.  (If you don't need an enable / disable condition, you'd be better off using just an Option.)
+
+So that's LockedOptions -- a name, one or more conditions describing whether the menu item is enabled or disabled, and optionally an icon and/or a command to be executed.  There's a lot of fiddliness in there about needing to use the game's internal names of things, but all of these are available online in the Homecoming wiki, among other places.
 
 ## Further Reading
 
