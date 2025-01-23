@@ -6,6 +6,8 @@ As you can see, there are three types of binds we can create here, "Simple Binds
 
 Check the blue "Help" buttons to the right of each "New Bind" button for more information.
 
+## Simple Binds
+
 Let's get right into it, and make a new Simple Bind.  Click the "New Simple Bind" button, and you'll be prompted for a name for your bind.  Each bind needs a unique name, but it can be as descriptive as you like, so something like "Full Supergroup Mode" is not unreasonable.  Let's use that name in our example.  Type in the name and press <kbd>Enter</kbd>.
 
 ![image](https://github.com/user-attachments/assets/a81a6c35-33b1-4f2c-8950-d9058f7728ed)
@@ -65,3 +67,39 @@ Then, click the "Write Binds" button to write your binds out.  If you haven't re
 Go ahead and load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
 
 And now, let's try it out!  Hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should change into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green.
+
+### What next?
+
+We have an exciting and fun way to get into Supergroup Mode now, but eventually we'll want to get back into normal mode.  Let's take a look at the buttons to the right of our new Simple Bind:
+
+![image](https://github.com/user-attachments/assets/d0bd354e-8dc3-4b3c-b9e4-f90a9d1642fc)
+
+With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting over to get back out of Supergroup Mode, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
+
+![image](https://github.com/user-attachments/assets/6276b01a-bb06-46f0-9d5a-525e6beb4da4)
+
+And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder using the "gear" icon, and change around our three steps.
+
+![image](https://github.com/user-attachments/assets/03a4381a-d50d-48ba-97db-11e39fcd6334)
+
+This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
+
+You can select a step and click the "Edit" button to change it, or just double-click on a step.  Let's make the following changes:
+
+* SuperGroup mode to "Off"
+* Costume Change to costume 1, no emote
+* Window Color back to the game default (R: 36, G: 145, B: 255, A: 255)
+
+Once you're done, click "OK" and you should see the changes in the new bind.  Let's poke the "Bind Key" button, and assign it Ctrl-O.
+
+![image](https://github.com/user-attachments/assets/84c6dc63-50ab-4cd1-bfd1-8c7968b726d0)
+
+Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and UI color, with those two keybinds.
+
+And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibilities -- there's a lot more to it, which we'll explore in a separate page.  But that's the general idea:
+
+* Create a SimpleBind
+* Configure the Bind Contents using PowerBinder
+* Assign a Bind Key
+* Write Binds and load them into the game
+* Profit
