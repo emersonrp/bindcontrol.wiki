@@ -103,3 +103,43 @@ And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibi
 * Assign a Bind Key
 * Write Binds and load them into the game
 * Profit
+
+
+## Complex Binds
+
+It might have occurred to you that for something like in and out of Supergroup Mode, it seems wasteful to use two separate keys.  What we'd really like is to be able to toggle these two states with the same keybind.  Enter Complex Binds.
+
+Go ahead and poke the "New Complex Bind" button and name it "Supergroup Mode Toggle" and you'll see a new blank Complex Bind show up:
+
+![image](https://github.com/user-attachments/assets/5d3dc595-ed1d-4527-9d22-571c6bf2813f)
+
+This should look familiar, but different.  New things to notice:
+
+* The contents field is labeled "Step 1"
+* The contents field has a red "X" button next to the PowerBinder button
+* There is a new "Add Step..." button at the bottom of the bind.
+
+Complex binds have one or more steps (usually more, as a one-step Complex Bind might as well be a Simple Bind).  Each step is a complete and separate PowerBinder configuration.  The entire Complex Bind, however, has just one Bind Key.
+
+When the Bind Key is pressed for the first time, Step 1 will execute.  When it's pressed the next time, the next step will execute.  This will continue, one step per press of the keybind until it gets to the end.  At that point, it wraps around back to the first step.  This can be leveraged to make quite interesting and complicated behavior.
+
+We're not wanting to do anything too crazy, though.  Let's replicate the functionality of our two Simple Binds in this Complex Bind.  Go ahead and poke the PowerBinder button, and set up the resulting PowerBinder dialog like you did the first Simple Bind.  When you're done and close PowerBinder, you should see this:
+
+![image](https://github.com/user-attachments/assets/efe34bb6-b73e-426b-aba7-9dc754e3b2cf)
+
+Now, the magic.  Click the "Add Step..." button, and a second PowerBinder configuration should appear:
+
+![image](https://github.com/user-attachments/assets/5d1eac68-df6d-4065-9b0b-ab237bdefdc8)
+
+Click on the second step's PowerBinder button, and configure it like your second Simple Bind.
+
+Now, all that's left is to give it a keybinding and try it out.  Poke the Bind Key button, and let's select Ctrl-T for this one.
+
+![image](https://github.com/user-attachments/assets/a4c9d1e9-8113-4895-b4c9-7118b9085f4f)
+
+Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
+
+It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggle your Supergroup Mode, switch between your two costumes, and change the window/ui color to match your current mode.  _(NOTE:  the game prevents you from changing costumes more often than every thirty seconds, so spamming this keybind will toggle Supergroup Mode and change the window color but refuse to change costumes any faster.)_
+
+Despite the name, that's really all there is to Complex Binds -- they are basically a series of Simple Binds that execute in rotation, tied to a single Bind Key.
+
