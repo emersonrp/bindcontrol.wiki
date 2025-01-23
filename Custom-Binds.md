@@ -54,7 +54,7 @@ Go ahead and click "OK" to add this step.
 
 Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
-![image](https://github.com/user-attachments/assets/474fb585-efa1-431a-b4fd-18b01ecc3da3)
+![image](https://github.com/user-attachments/assets/848bed21-38bf-4331-a718-6815f346ddda)
 
 You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.  _(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)_
 
@@ -76,11 +76,11 @@ We have an exciting and fun way to get into Supergroup Mode now, but eventually 
 
 With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting a new bind from scratch to get back out of Supergroup Mode, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
 
-![image](https://github.com/user-attachments/assets/6276b01a-bb06-46f0-9d5a-525e6beb4da4)
+![image](https://github.com/user-attachments/assets/d2586071-cbee-4236-82b5-395d03fd6690)
 
 And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder using the "gear" icon, and change around our three steps.
 
-![image](https://github.com/user-attachments/assets/03a4381a-d50d-48ba-97db-11e39fcd6334)
+![image](https://github.com/user-attachments/assets/3566dd72-ae9d-4ad4-bb73-df7d1cede74f)
 
 This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
 
@@ -92,7 +92,7 @@ You can select a step and click the "Edit" button to change it, or just double-c
 
 Once you're done, click "OK" and you should see the changes in the new bind.  Let's poke the "Bind Key" button, and assign it Ctrl-O.
 
-![image](https://github.com/user-attachments/assets/84c6dc63-50ab-4cd1-bfd1-8c7968b726d0)
+![image](https://github.com/user-attachments/assets/9ce0a083-a9a0-4010-954f-d9e5b2337264)
 
 Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and UI color, with those two keybinds.
 
@@ -125,17 +125,17 @@ When the Bind Key is pressed for the first time, Step 1 will execute.  When it's
 
 We're not wanting to do anything too crazy, though.  Let's replicate the functionality of our two Simple Binds in this Complex Bind.  Go ahead and poke the PowerBinder button, and set up the resulting PowerBinder dialog like you did the first Simple Bind.  When you're done and close PowerBinder, you should see this:
 
-![image](https://github.com/user-attachments/assets/efe34bb6-b73e-426b-aba7-9dc754e3b2cf)
+![image](https://github.com/user-attachments/assets/5427148f-4f74-4e92-9574-ecc33a911999)
 
 Now, the magic.  Click the "Add Step..." button, and a second PowerBinder configuration should appear:
 
-![image](https://github.com/user-attachments/assets/5d1eac68-df6d-4065-9b0b-ab237bdefdc8)
+![image](https://github.com/user-attachments/assets/5efb29a4-e0dc-4a74-ba35-6965f9d86db3)
 
 Click on the second step's PowerBinder button, and configure it like your second Simple Bind.
 
 Now, all that's left is to give it a keybinding and try it out.  Poke the Bind Key button, and let's select Ctrl-T for this one.
 
-![image](https://github.com/user-attachments/assets/a4c9d1e9-8113-4895-b4c9-7118b9085f4f)
+![image](https://github.com/user-attachments/assets/b93bce34-da40-465e-8d58-4e41a119e399)
 
 Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
 
