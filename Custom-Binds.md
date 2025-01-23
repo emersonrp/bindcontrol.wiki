@@ -50,7 +50,7 @@ Go ahead and click "OK" to add this step.
 
 ![image](https://github.com/user-attachments/assets/25806501-fb0a-4d09-8773-12a471a00fca)
 
-Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmode$$cce 4 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
+Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 4 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
 ![image](https://github.com/user-attachments/assets/474fb585-efa1-431a-b4fd-18b01ecc3da3)
 
