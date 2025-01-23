@@ -74,7 +74,7 @@ We have an exciting and fun way to get into Supergroup Mode now, but eventually 
 
 ![image](https://github.com/user-attachments/assets/d0bd354e-8dc3-4b3c-b9e4-f90a9d1642fc)
 
-With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting over to get back out of Supergroup Mode, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
+With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting a new bind from scratch to get back out of Supergroup Mode, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
 
 ![image](https://github.com/user-attachments/assets/6276b01a-bb06-46f0-9d5a-525e6beb4da4)
 
@@ -84,7 +84,7 @@ And just like that, we have two Simple Binds.  BindControl will leave the Bind K
 
 This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
 
-You can select a step and click the "Edit" button to change it, or just double-click on a step.  Let's make the following changes:
+You can select a step and click the "Edit" button to change it, or just double-click the step in the list.  Let's make the following changes:
 
 * SuperGroup mode to "Off"
 * Costume Change to costume 1, no emote
@@ -98,7 +98,7 @@ Go ahead and save your Profile, "Write Binds," reload them into the game, and te
 
 And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibilities -- there's a lot more to it, which we'll explore in a separate page.  But that's the general idea:
 
-* Create a SimpleBind
+* Create a Simple Bind
 * Configure the Bind Contents using PowerBinder
 * Assign a Bind Key
 * Write Binds and load them into the game
