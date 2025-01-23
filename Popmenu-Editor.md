@@ -97,7 +97,7 @@ The Value of the Option is the slash command that will be run, in this case, "Po
 
 That's all there is to Options - a Name and a Value, with an optional hotkey.  Let's move on to LockedOptions.
 
-![image](https://github.com/user-attachments/assets/4df3f1cb-c339-433b-b48b-e77b3c7aafa2)
+![image](https://github.com/user-attachments/assets/d306098f-7ecc-449f-9b63-a37c4951fab8)
 
 There's a lot more going on here, though each particular LockedOption usually doesn't use much of it.  Let's look at each of the fields that are available here:
 
@@ -119,6 +119,8 @@ Make sense?  Let's look at the remaining fields, which determine whether the Loc
 * **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True for [any valid value](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_StoreProduct_Identifiers).
 * **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to [look up online](https://cod.uberguy.net/html/index.html).
 * **PowerOwned**: checks whether the character has the named power.  Again, uses the internal power name.
+
+The "search" buttons to the right of each field will open your webbrowser to the appropriate page for looking up possible values for that field.
 
 At least one condition must be specified.  (If you don't need an enable / disable condition, you'd be better off using just an Option.)
 
