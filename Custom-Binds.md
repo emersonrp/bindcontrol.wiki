@@ -2,11 +2,11 @@ The Custom Binds tab is where much of the deeper power of BindControl lives.  He
 
 ![image](https://github.com/user-attachments/assets/a31851f7-9045-4a97-91d2-2513fdeabd11)
 
-As you can see, there are three types of binds we can create here, "Simple Binds" which bind a single keypress to a series of one or more slash commands to be executed sequentially;  "Complex Binds" which can be thought of as a series of Simple Binds executed in rotation on multiple presses of a keybind, and "Buffer Binds" which can set up a keybind to buff each of your teammates and pets with one or more buffs using repeated presses of a single key per target.
+As you can see, there are three types of binds we can create here, "Simple Binds" which bind a single keypress to a series of one or more slash commands to be executed sequentially;  "Complex Binds" which can be thought of as a series of Simple Binds executed in rotation on multiple presses of a keybind; and "Buffer Binds" which can set up a keybind to buff each of your teammates and pets with one or more buffs using repeated presses of a single key per target.
 
 Check the blue "Help" buttons to the right of each "New Bind" button for more information.
 
-Let's get right into it, and make a new Simple Bind.  Click the "New Simple Bind" button.  You'll be prompted for a name for your bind.  Each bind needs a unique name, but it can be as descriptive as you like, so something like "Full Supergroup Mode" is not unreasonable.  Let's use that name in our example.  Type in the name and press <kbd>Enter</kbd>.
+Let's get right into it, and make a new Simple Bind.  Click the "New Simple Bind" button, and you'll be prompted for a name for your bind.  Each bind needs a unique name, but it can be as descriptive as you like, so something like "Full Supergroup Mode" is not unreasonable.  Let's use that name in our example.  Type in the name and press <kbd>Enter</kbd>.
 
 ![image](https://github.com/user-attachments/assets/a81a6c35-33b1-4f2c-8950-d9058f7728ed)
 
