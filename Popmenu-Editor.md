@@ -75,10 +75,10 @@ Let's look at what these look like in-game:
 
 At the top of the main menu is a **Title** entry, "Commands" -- you can see that it's bold/heavy text and centered.  Directly below that is a **Divider**, showing as a thin horizontal line.
 
-Going down from there are a number of **Submenu** items, with the little &#9654; on the right side indicating there are subitems.
+Going down from there are a number of **Submenu** items, with the little &#9654; on the right side indicating there are subitems.  The "Fast Travel" submenu is selected, and its submenu is popped up to the right.
 
 The right side submenu is composed of **Option** and/or **LockedOption** items, separated by a couple of **Divider** items.
 
-You can see that the **Submenu**, **Option**, and **LockedOption** items can have hotkeys defined for them, which are in white text to distinguish them from the light-blue of the normal text.
+You can see that the **Submenu**, **Option**, and **LockedOption** items can have hotkeys defined for them, which are in white text to distinguish them from the light-blue of the normal text.  Pressing one of those keys while the popmenu is showing will activate that item, either displaying a submenu, or running the slash command associated with an **Option** / **LockedOption**.
 
-Addiionally, **Option** and **LockedOption** items can have icons associated with them.
+Addiionally, you can see that **Option** and **LockedOption** items can have icons associated with them.
