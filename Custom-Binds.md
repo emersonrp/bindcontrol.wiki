@@ -36,7 +36,7 @@ The read-only text field at the bottom shows what the contents of the keybind wi
 
 Let's change to our fourth costume, and use the "Fireworks" emote.  Set up the pickers appropriately, and click "OK" to add the step.
 
-![image](https://github.com/user-attachments/assets/da2e346a-0402-4c9e-bc1c-4cebe8430dc6)
+![image](https://github.com/user-attachments/assets/48bcccb1-b41c-4997-b9a9-6ae6c9bb0492)
 
 Now we see the two steps we've added in the list.  The buttons on the right side of the dialog let you delete steps, move them up or down in the sequence, and edit the ones that are configurable.  Let's add one more step before we finish with PowerBinder.  Once more, click the "Add Step" picker, and choose "Window Color."  You should see a color-picking dialog:
 
@@ -48,11 +48,11 @@ This step enables us to change the overall color of the game's windows and UI.  
 
 Go ahead and click "OK" to add this step.
 
-![image](https://github.com/user-attachments/assets/a29f2c28-a79d-4129-9bd4-f8b1f45ca7f5)
+![image](https://github.com/user-attachments/assets/25806501-fb0a-4d09-8773-12a471a00fca)
 
 Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmode$$cce 4 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
-![image](https://github.com/user-attachments/assets/3f8d7011-090e-4865-a956-792bdf3e5c38)
+![image](https://github.com/user-attachments/assets/474fb585-efa1-431a-b4fd-18b01ecc3da3)
 
 You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.  _(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)_
 
