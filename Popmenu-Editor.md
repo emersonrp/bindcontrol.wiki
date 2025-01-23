@@ -81,7 +81,36 @@ The right side submenu is composed of **Option** and/or **LockedOption** items, 
 
 You can see that the **Submenu**, **Option**, and **LockedOption** items can have hotkeys defined for them, which are in white text to distinguish them from the light-blue of the normal text.  Pressing one of those keys while the popmenu is showing will activate that item, either displaying a submenu, or running the slash command associated with an **Option** / **LockedOption**.
 
-Addiionally, you can see that **Option** and **LockedOption** items can have icons associated with them.
+Addiionally, **LockedOption** items can have icons associated with them, as you can see in the submenu.
+
+## Options and LockedOptions
+
+As you can see, Options and LockedOptions contain most of the useful and interesting functionality of popmenus.  Let's look at how the editor works with them.
+
+When you use the right-click menu to insert a new Option, or to edit an existing one, you'll get a small editing dialog.  Here's an example of an Option being edited:
+
+![image](https://github.com/user-attachments/assets/150076de-2387-4c45-9883-e58a074b3e7c)
+
+The Name of the Option is "Ouroboros Portal".  This is how it will appear in the popmenu.  The "&" before the initial "O" turns that letter into a hotkey, so in this case, when the menu is open in the game, you can either click on the menu item to activate it, or just hit the <kbd>O</kbd> key.  You can put the "&" before any letter in the name.
+
+The Value of the Option is the slash command that will be run, in this case, "PowExecName Ouroboros Portal".  Note that you don't put the initial "/" before the slash command.  When you click on the item, or press its hotkey, it will be just as if you'd typed "/powexecname Ouroboros Portal" into the chat field.
+
+That's all there is to Options - a Name and a Value, with an optional hotkey.  Let's move on to LockedOptions.
+
+![image](https://github.com/user-attachments/assets/8226083e-f47e-4b9e-8931-5258f11b8113)
+
+There's a lot more going on here, though this particular LockedOption doesn't use much of it.  Let's look at each of the fields that are available here:
+
+* **DisplayName**: this is just like the Name field for an Option -- it's what will appear in the menu.  Using "&" to define a hotkey is supported.
+* **Command**: this is identical to the Value field for an Option.  When the LockedOption is clicked, whatever is in this field will be executed as a slash command.
+* **Icon**:  the internal name of any of the thousands of in-game icons.  If set correctly, this will put that icon on the menu item, as you saw in the above screenshot.
+
+"But wait, there's no Command there!"  That's right.  This LockedOption doesn't actually do anything.  LockedOptions are "Locked" because they can check several different things to determine whether the menu item is disabled or enabled.  In this case, you can see the "Badge" field contains "VanguardCoOpTF" which is the internal name of the "Apocalyptic" badge.  If the character has this badge, the menu item will be enabled, otherwise it'll be disabled.  This means that with this popmenu, it's possible to browse this giant hierarchical list of badges in-game, and see at a glance which ones have been earned and which ones still need to be worked on.
+
+If there were a Command in this LockedOption, it would only be able to be activated if the character had earned the "Apocalyptic" badge.
+
+Make sense?  Let's look at the remaining fields, which determine whether the LockedOption is enabled or disabled:
+
 
 
 ## Further Reading
