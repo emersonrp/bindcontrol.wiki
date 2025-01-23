@@ -139,7 +139,7 @@ Now, all that's left is to give it a keybinding and try it out.  Poke the Bind K
 
 Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
 
-It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggle your Supergroup Mode, switch between your two costumes, and change the window/ui color to match your current mode.  _(NOTE:  the game prevents you from changing costumes more often than every thirty seconds, so spamming this keybind will toggle Supergroup Mode and change the window color but refuse to change costumes any faster.)_
+It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggle your Supergroup Mode, switch between your two costumes, and change the window/ui color to match your current mode.  _(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming this keybind will toggle Supergroup Mode and change the window color but refuse to change costumes any faster.)_
 
 Despite the name, that's really all there is to Complex Binds -- they are basically a series of Simple Binds that execute in rotation, tied to a single Bind Key.
 
