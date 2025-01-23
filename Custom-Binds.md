@@ -42,5 +42,20 @@ This step enables us to change the overall color of the game's windows and UI.  
 
 Go ahead and click "OK" to add this step.
 
+![image](https://github.com/user-attachments/assets/a29f2c28-a79d-4129-9bd4-f8b1f45ca7f5)
 
+Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmode$$cce 4 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
+![image](https://github.com/user-attachments/assets/3f8d7011-090e-4865-a956-792bdf3e5c38)
+
+You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.  _(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)_
+
+The only thing left to do is set up a Bind Key.  Let's make this Simple Bind use Ctrl-S -- go ahead and click the Bind Key Button, and hit <kbd>CTRL</kbd><kbd>S</kbd>.  Click "OK" and you should be ready to try out your bind!
+
+If you haven't done so in a bit, go ahead and save your Profile so you don't lose any work.
+
+Then, click the "Write Binds" button to write your binds out.  If you haven't read the [Getting Started with BindControl](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide yet, go ahead and check that out for more details about using the Key Binding dialog and the Write Binds button, and how to load your binds into City of Heroes.
+
+Go ahead and load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
+
+And now, let's try it out!  Hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should change into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green.
