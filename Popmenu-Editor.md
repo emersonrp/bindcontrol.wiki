@@ -97,13 +97,13 @@ The Value of the Option is the slash command that will be run, in this case, "Po
 
 That's all there is to Options - a Name and a Value, with an optional hotkey.  Let's move on to LockedOptions.
 
-![image](https://github.com/user-attachments/assets/8226083e-f47e-4b9e-8931-5258f11b8113)
+![image](https://github.com/user-attachments/assets/4df3f1cb-c339-433b-b48b-e77b3c7aafa2)
 
-There's a lot more going on here, though this particular LockedOption doesn't use much of it.  Let's look at each of the fields that are available here:
+There's a lot more going on here, though each particular LockedOption usually doesn't use much of it.  Let's look at each of the fields that are available here:
 
 * **DisplayName**: this is just like the Name field for an Option -- it's what will appear in the menu.  Using "&" to define a hotkey is supported.
 * **Command**: this is identical to the Value field for an Option.  When the LockedOption is clicked, whatever is in this field will be executed as a slash command.
-* **Icon**:  the internal name of any of the thousands of in-game icons.  If set correctly, this will put that icon on the menu item, as you saw in the above screenshot.
+* **Icon**:  the internal name of any of the thousands of in-game icons.  If set, this will put the specified icon on the left side of the menu item, as you saw in the above screenshot.
 
 "But wait, there's no Command there!"  That's right.  This LockedOption doesn't actually do anything.
 
@@ -117,7 +117,7 @@ Make sense?  Let's look at the remaining fields, which determine whether the Loc
 * **Badge**: checks whether the character has earned the given badge.  The internal name for the badge needs to be used, which can be [looked up online](https://homecoming.wiki/wiki/Settitle_(Slash_Command)/listing).
 * **RewardToken**: checks if the character has earned one of a set of [emotes earnable in-game](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_RewardToken_Identifiers).
 * **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True.
-* **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to look up online.
+* **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to [look up online](https://cod.uberguy.net/html/index.html).
 * **PowerOwned**: checks whether the character has the named power.  Again, uses the internal power name.
 
 At least one condition must be specified.  (If you don't need an enable / disable condition, you'd be better off using just an Option.)
@@ -131,4 +131,4 @@ There are a number of good resources for exploring what's possible with popmenus
 Some good resources I've found online:
 * [Popmenu (Slash Command) at homecoming.wiki](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)) - a great high-level discussion of the capabilities of popmenus and the format of the files.  Contains a fairly thorough description of the minutiae of LockedOptions.
 * [The Consolidated List of Popmenus](https://forums.homecomingservers.com/topic/20987-the-consolidated-list-of-popmenus/) -- this was linked above, but in case you missed it, this thread contains many useful and interesting popmenus that the community has created.
-* [Shenanigunner's CoX Technical Reference Guide](https://www.shenanigunner.com/#TechGuide) -- a fantastically in-depth discussion of just about everything about the arcana of the game's interface.  Contains sections on keybinds, macros, popmenus, and more.  Highly recommended for those curious about this sort of thing.  PDF format. 
+* [Shenanigunner's CoX Technical Reference Guide](https://www.shenanigunner.com/#TechGuide) -- (PDF format) a fantastically in-depth discussion of just about everything about the arcana of the game's interface.  Contains sections on keybinds, macros, popmenus, and more.  Highly recommended for those curious about this sort of thing.
