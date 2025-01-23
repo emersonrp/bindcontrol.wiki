@@ -107,16 +107,16 @@ There's a lot more going on here, though each particular LockedOption usually do
 
 "But wait, there's no Command there!"  That's right.  This LockedOption doesn't actually do anything.
 
-LockedOptions are "Locked" because they can check several different conditions to determine whether the menu item is disabled or enabled.  In this case, the "Badge" field contains "VanguardCoOpTF" which is the internal name of the "Apocalyptic" badge.  If the character has this badge, the menu item will be enabled, otherwise it'll be disabled.  This means that with this popmenu, it's possible to browse this giant hierarchical list of badges in-game, and see at a glance which ones have been earned and which ones still need to be worked on.
+LockedOptions are "Locked" because they can check several different conditions to determine whether the menu item is enabled or disabled.  In this case, the "Badge" field contains "VanguardCoOpTF" which is the internal name of the "Apocalyptic" badge.  If the character has this badge, the menu item will be enabled, otherwise it'll be disabled.  This means that with this popmenu, it's possible to browse a giant organized list of badges in-game, and see at a glance which ones have been earned and which ones still need to be worked on.
 
 If there were a Command in this LockedOption, it would only be able to be activated if the character had earned the "Apocalyptic" badge.
 
 Make sense?  Let's look at the remaining fields, which determine whether the LockedOption is enabled or disabled:
 
-* **Authbit**: a legacy condition, having to do with purchases at the NCSoft Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True.
+* **Authbit**: a legacy condition, having to do with purchases at the NCSoft Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True for [any valid value](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_Authbit_Identifiers).
 * **Badge**: checks whether the character has earned the given badge.  The internal name for the badge needs to be used, which can be [looked up online](https://homecoming.wiki/wiki/Settitle_(Slash_Command)/listing).
 * **RewardToken**: checks if the character has earned one of a set of [emotes earnable in-game](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_RewardToken_Identifiers).
-* **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True.
+* **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True for [any valid value](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_StoreProduct_Identifiers).
 * **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to [look up online](https://cod.uberguy.net/html/index.html).
 * **PowerOwned**: checks whether the character has the named power.  Again, uses the internal power name.
 
