@@ -113,10 +113,10 @@ If there were a Command in this LockedOption, it would only be able to be activa
 
 Make sense?  Let's look at the remaining fields, which determine whether the LockedOption is enabled or disabled:
 
-* **Authbit**: a legacy condition, having to do with purchases at the NCSoft Store.  It basically does nothing useful now and will probably be removed from BindControl.
+* **Authbit**: a legacy condition, having to do with purchases at the NCSoft Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True.
 * **Badge**: checks whether the character has earned the given badge.  The internal name for the badge needs to be used, which can be [looked up online](https://homecoming.wiki/wiki/Settitle_(Slash_Command)/listing).
 * **RewardToken**: checks if the character has earned one of a set of [emotes earnable in-game](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)/List_of_RewardToken_Identifiers).
-* **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  It basically does nothing useful now and will probably be removed from BindControl.
+* **StoreProduct**: a legacy condition, having to do with purchases at the Paragon Store.  BindControl supports it so that old popmenus continue to work with the editor.  On Homecoming servers, this condition is always True.
 * **PowerReady**: checks a given power as to whether it's ready, ie, if the power is not currently on cooldown.  Uses the internal power name, which you'll need to look up online.
 * **PowerOwned**: checks whether the character has the named power.  Again, uses the internal power name.
 
