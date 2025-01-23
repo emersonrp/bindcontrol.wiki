@@ -20,11 +20,17 @@ Let's poke the PowerBinder button to open PowerBinder:
 
 The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  To add a step, you select the type of step you'd like to add by selecting something from the "Add Step" picker at the top.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding steps.
 
-Pop up the "Add Step" picker, and select "SG Mode Toggle" from the list.  You'll see that PowerBinder has added a step to the list:
+Pop up the "Add Step" picker, and select "SG Mode Toggle" from the list.  It'll pop up a little dialog to configure this step:
 
-![image](https://github.com/user-attachments/assets/4902bcab-ca9d-4ade-a415-6a5723ae2cf2)
+![image](https://github.com/user-attachments/assets/eb3066a6-a9d6-44d0-a284-6de3606f2c8d)
 
-The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmode" but let's add a couple more steps to make it interesting.  Click the "Add Step" picker again, and this time select "Costume Change."  This time, PowerBinder shows a small dialog you can use to configure this step.  In this case, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
+We want this bind to put us into supergroup mode, so let's pick the "On" radio button, and click "OK."
+
+You'll see that PowerBinder has added a step to the list:
+
+![image](https://github.com/user-attachments/assets/62bbf9f9-c95a-4a5a-bd31-484bd462cd1f)
+
+The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmodeset 1" but let's add a couple more steps to make it interesting.  Click the "Add Step" picker again, and this time select "Costume Change."  For this step, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
 
 ![image](https://github.com/user-attachments/assets/d9f38697-a249-4d8e-9979-d1bade4a361b)
 
