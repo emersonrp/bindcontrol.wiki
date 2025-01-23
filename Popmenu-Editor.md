@@ -66,7 +66,7 @@ Popmenus can have several different types of items in them.  As an overview:
 * **Title**: a line of bold text, useful for labeling submenus or related groups of menu items.  Clicking on a title does nothing.
 * **Divider**: a horizontal line in the popmenu, typically for separating groups of related items.
 * **Option**: a named item that, when clicked, will execute a given slash command, such as activating a power or changing costume.
-* **LockedOption**: similar to an option, but able to check certain conditions to decide whether the menu item is enabled to be clicked on.  Conditions can include whether a given power is on cooldown, whether a given badge is owned by the character, and more.  We'll discuss this in greater depth below.
+* **LockedOption**: similar to an **Option**, but able to check certain conditions to decide whether the menu item is enabled to be clicked on.  Conditions can include whether a given power is on cooldown, whether a given badge is owned by the character, and more.  We'll discuss this in greater depth below.
 
 Let's look at what these look like in-game:
 
@@ -82,3 +82,13 @@ The right side submenu is composed of **Option** and/or **LockedOption** items, 
 You can see that the **Submenu**, **Option**, and **LockedOption** items can have hotkeys defined for them, which are in white text to distinguish them from the light-blue of the normal text.  Pressing one of those keys while the popmenu is showing will activate that item, either displaying a submenu, or running the slash command associated with an **Option** / **LockedOption**.
 
 Addiionally, you can see that **Option** and **LockedOption** items can have icons associated with them.
+
+
+## Further Reading
+
+There are a number of good resources for exploring what's possible with popmenus.  Also, popmenu files are just specially-formatted text files, so they can be opened up with a text editor of your choice.  Examining the innards of existing popmenus is a great learning exercise.
+
+Some good resources I've found online:
+* [Popmenu (Slash Command) at homecoming.wiki](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)) - a great high-level discussion of the capabilities of popmenus and the format of the files.
+* [The Consolidated List of Popmenus](https://forums.homecomingservers.com/topic/20987-the-consolidated-list-of-popmenus/) -- this was linked above, but in case you missed it, this thread contains many useful and interesting popmenus that the community has created.
+* [Shenanigunner's CoX Technical Reference Guide](https://www.shenanigunner.com/#TechGuide) -- a fantastically in-depth discussion of just about everything about the arcana of the game's interface.  Contains sections on keybinds, macros, popmenus, and more.  Highly recommended for those curious about this sort of thing.  PDF format. 
