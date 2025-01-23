@@ -38,7 +38,7 @@ The read-only text field at the bottom shows what the contents of the keybind wi
 
 Let's change to our fourth costume, and use the "Fireworks" emote.  Set up the pickers appropriately, and click "OK" to add the step.
 
-![image](https://github.com/user-attachments/assets/48bcccb1-b41c-4997-b9a9-6ae6c9bb0492)
+![image](https://github.com/user-attachments/assets/d35eddd9-b49b-4abb-9d2e-58f530fa2083)
 
 Now we see the two steps we've added in the list.  The buttons on the right side of the dialog let you delete steps, move them up or down in the sequence, and edit the ones that are configurable.  Let's add one more step before we finish with PowerBinder.  Once more, click the "Add Step" picker, and choose "Window Color."  You should see a color-picking dialog:
 
@@ -50,9 +50,9 @@ This step enables us to change the overall color of the game's windows and UI.  
 
 Go ahead and click "OK" to add this step.
 
-![image](https://github.com/user-attachments/assets/25806501-fb0a-4d09-8773-12a471a00fca)
+![image](https://github.com/user-attachments/assets/31c8910d-21e3-4b1e-889a-7b551d82ecc7)
 
-Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 4 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
+Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
 ![image](https://github.com/user-attachments/assets/474fb585-efa1-431a-b4fd-18b01ecc3da3)
 
