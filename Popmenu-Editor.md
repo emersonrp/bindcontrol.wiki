@@ -68,3 +68,15 @@ Popmenus can have several different types of items in them.  As an overview:
 * **Option**: a named item that, when clicked, will execute a given slash command, such as activating a power or changing costume.
 * **LockedOption**: similar to an option, but able to check certain conditions to decide whether the menu item is enabled to be clicked on.  Conditions can include whether a given power is ready, whether a given badge is owned by the character, and more.  We'll discuss this in greater depth below.
 
+Let's look at what these look like in-game:
+
+![image](https://github.com/user-attachments/assets/866e9c3f-056a-4046-8312-c6b071200458)<br>
+<sup>(source: <https://forums.homecomingservers.com/topic/25097-topic-replaced-commands-popmenu-including-long-range-teleport-available-zones/>)</sup>
+
+At the top of the left part of the menu is a **Title** entry, "Commands" -- you can see that it's bold/heavy text and centered.  Directly below that is a **Divider**, showing as a thin horizontal line.
+
+Going down from there are a number of **Submenu** items, with the little &gt; on the right side indicating there are subitems.  These are also grouped by a few **Divider** items.
+
+The right side of the menu is composed of **Option** and/or **LockedOption** items, separated by a couple of **Divider** items.
+
+You can see that the **Submenu**, **Option**, and **LockedOption** items can have defined for them which are in white text, to distinguish them from the light-blue of the normal text.  Addiionally, **Option** and **LockedOption** items can have icons associated with them.
