@@ -43,3 +43,5 @@ These binds are initially set to the game's default settings for them, but you c
 * **AutoReply to incoming /tell**: this will start a /tell back to the last person that sent you a /tell.  This makes private chats simpler and quicker.  Remember to make sure your reply is going where you think it is -- it's easy to forget or not notice who actually sent you the last /tell you received.  Recall also that some keybinds will send you a /tell from yourself!
 * **Send /tell to current target**:  Just what it says, this will start a private /tell to whomever you have targeted.
 * **Pop up QuickChat menu**:  The QuickChat menu is the popup menu that appears when you click on the little "speech bubble" icon at the right of the chat input field, that contains a hierarchical menu of emotes, as well as menu items for adjusting your character's notoriety.
+
+![Quickchat2](https://github.com/user-attachments/assets/0c281477-6281-4ebe-8e38-44f3b5e18fb8)
