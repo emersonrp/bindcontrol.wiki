@@ -143,3 +143,4 @@ It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggl
 
 Despite the name, that's really all there is to Complex Binds -- they are basically a series of Simple Binds that execute in rotation, tied to a single Bind Key.
 
+## Buffer Binds _(coming soon)_
