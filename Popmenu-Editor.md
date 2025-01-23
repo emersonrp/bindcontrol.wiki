@@ -57,5 +57,14 @@ Here, the "Apocalyptic" menu item has been right-clicked, and the context popup 
 * **Edit**: this will open a small editor dialog, which will be different depending on the type of menu item.
 * **Delete**: this will remove the menu item completely.
 * **Move Up** / **Move Down**: these are for rearranging items within the menu.
-* **Insert**: this will allow you to insert a new menu item after the one you've clicked on.  We'll discuss the various type of menu item next.
+* **Insert**: this will allow you to insert a new menu item after the one you've clicked on.  We'll discuss the various types of menu items next.
+
+## Popmenu Items
+
+Popmenus can have several different types of items in them.  As an overview:
+* **Submenu**: a named submenu item, under which you can add any other menu items you like.
+* **Title**: a read-only static bit of text, useful for labeling submenus or related groups of menu items.
+* **Divider**: a horizontal line in the popmenu, typically for separating groups of related items.
+* **Option**: a named item that, when clicked, will execute a given slash command, such as activating a power or changing costume.
+* **LockedOption**: similar to an option, but able to check certain conditions to decide whether the menu item is enabled to be clicked on.  Conditions can include whether a given power is ready, whether a given badge is owned by the character, and more.  We'll discuss this in greater depth below.
 
