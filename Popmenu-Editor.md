@@ -126,7 +126,7 @@ So that's LockedOptions -- a name, one or more conditions describing whether the
 
 ## Further Reading
 
-There are a number of good resources for exploring what's possible with popmenus.  Also, popmenu files are just specially-formatted text files, so they can be opened up with a text editor of your choice.  Examining the innards of existing popmenus is a great learning exercise.
+There are a number of online resources for exploring what's possible with popmenus.  Also, popmenu files are just specially-formatted text files, so they can be opened up with a text editor of your choice.  Examining the innards of existing popmenus is a great learning exercise.
 
 Some good resources I've found online:
 * [Popmenu (Slash Command) at homecoming.wiki](https://homecoming.wiki/wiki/Popmenu_(Slash_Command)) - a great high-level discussion of the capabilities of popmenus and the format of the files.  Contains a fairly thorough description of the minutiae of LockedOptions.
