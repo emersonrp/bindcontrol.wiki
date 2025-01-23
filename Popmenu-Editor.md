@@ -103,7 +103,7 @@ There's a lot more going on here, though each particular LockedOption usually do
 
 * **DisplayName**: this is just like the Name field for an Option -- it's what will appear in the menu.  Using "&" to define a hotkey is supported.
 * **Command**: this is identical to the Value field for an Option.  When the LockedOption is clicked, whatever is in this field will be executed as a slash command.
-* **Icon**:  the internal name of any of the thousands of in-game icons.  If set, this will put the specified icon on the left side of the menu item, as you saw in the above screenshot.
+* **Icon**:  the internal name of any of the [thousands of in-game icons](https://homecoming.wiki/wiki/Macro_image_(Slash_Command)).  If set, this will put the specified icon on the left side of the menu item, as you saw in the above screenshot.
 
 "But wait, there's no Command there!"  That's right.  This LockedOption doesn't actually do anything.
 
