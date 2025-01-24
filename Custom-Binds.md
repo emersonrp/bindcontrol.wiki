@@ -30,9 +30,9 @@ So let's take a look at it.  Go ahead and poke the PowerBinder button to open Po
 
 ![image](https://github.com/user-attachments/assets/7172179f-b451-4180-b833-203420104da2)
 
-The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  To add a step, you select the type of step you'd like to add by selecting something from the "Add Step" picker at the top.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding steps.
+The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  To add a step, you select the type of step you'd like to add from the "Add Step" picker at the top.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding steps.
 
-Pop up the "Add Step" picker, and select "Supergroup Mode" from the list.  It'll pop up a little dialog to configure this step:
+Click on the "Add Step" picker, and select "Supergroup Mode" from the list.  It'll pop up a little dialog to configure this step:
 
 ![image](https://github.com/user-attachments/assets/eb3066a6-a9d6-44d0-a284-6de3606f2c8d)
 
