@@ -30,7 +30,7 @@ So let's take a look at it.  Go ahead and poke the PowerBinder button to open Po
 
 ![image](https://github.com/user-attachments/assets/7172179f-b451-4180-b833-203420104da2)
 
-The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  To add a step, you select the type of step you'd like to add from the "Add Step" picker at the top.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding steps.
+The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding some steps.
 
 Click on the "Add Step" picker, and select "Supergroup Mode" from the list.  It'll pop up a little dialog to configure this step:
 
@@ -78,7 +78,7 @@ Then, click the "Write Binds" button to write your binds out.  If you haven't re
 
 So, load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
 
-And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should switch into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green.
+And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should switch into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green to let you know you're showing your colors.
 
 ### What next?
 
@@ -108,9 +108,9 @@ Once you're done, click "OK" and you should see the changes in the new bind.  Le
 
 Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and UI color, with those two keybinds.
 
-_**<sup>(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming these keybinds faster than that will toggle Supergroup Mode and change the window color but refuse to change costumes.)</sup>**_
+_**<sup>(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming these keybinds faster than that will toggle Supergroup Mode and change the window color but your costume won't change.)</sup>**_
 
-And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibilities -- there's a lot more to it, which we'll explore in a separate page.  But that's the general idea:
+And that's Simple Binds.  Of course, we've just barely touched on PowerBinder's possibilities -- there's a lot more to it, which we'll explore in a separate page.  But that's the general flow of making Simple Binds:
 
 * Create a Simple Bind
 * Configure the Bind Contents using PowerBinder
