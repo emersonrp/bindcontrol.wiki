@@ -78,7 +78,7 @@ Then, click the "Write Binds" button to write your binds out.  If you haven't re
 
 So, load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
 
-And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should switch into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green to let you know you're showing your colors.
+And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should switch into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the game windows should turn green to let you know you're showing your colors.
 
 ### What next?
 
@@ -106,7 +106,7 @@ Once you're done, click "OK" and you should see the changes in the new bind.  Le
 
 ![image](https://github.com/user-attachments/assets/9ce0a083-a9a0-4010-954f-d9e5b2337264)
 
-Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and UI color, with those two keybinds.
+Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and window color, with those two keybinds.
 
 _**<sup>(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming these keybinds faster than that will toggle Supergroup Mode and change the window color but your costume won't change.)</sup>**_
 
