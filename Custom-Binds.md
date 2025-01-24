@@ -12,11 +12,21 @@ Let's get right into it, and make a new Simple Bind.  Click the "New Simple Bind
 
 ![image](https://github.com/user-attachments/assets/a81a6c35-33b1-4f2c-8950-d9058f7728ed)
 
-BindControl has now added a new Simple Bind to your list of Custom Binds.  It's not configured yet, so the "Bind Contents" and "Bind Key" fields are highlighted in red.  We need to get both of those filled out in order to make the bind work.
+BindControl has now added a new Simple Bind to your list of Custom Binds.  It's not configured yet, so the "Bind Contents" and "Bind Key" fields are highlighted in red.  We need understand both of those and get them filled out, in order to make the bind work.  The fields are:
 
-First, the "Bind Contents" field.  See the little "gear" icon to the right of it?  That will launch PowerBinder, which is a tool for creating a list of slash commands to execute when the Bind Key is pressed.  PowerBinder has a lot of features, and we're not going to look at all of them right now, but later you should check the PowerBinder wiki page (_under construction_) for all the details on what it's capable of and how to use it.
+* the "Bind Contents" field.  See the little "gear" icon to the right of it?  That will launch PowerBinder, which is a tool for creating a list of slash commands to execute when the Bind Key is pressed.  PowerBinder will help you configure the "payload" for the keybind in a straightforward and intuitive way.  PowerBinder has a lot of features, and we're not going to look at all of them right now, but later you should check the PowerBinder wiki page (_under construction_) for all the details on what it's capable of and how to use it.
 
-Let's poke the PowerBinder button to open PowerBinder:
+* the "Bind Key" button.  If you came here by way of the [Getting Started with BindControl](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide, you've already used one of these to tinker with the "Start Chat" bind on the General tab.  This is exactly the same.
+
+So.  Let's get to it.  First up, the "Bind Contents" field, and PowerBinder.
+
+## Powerbinder
+
+First, what is PowerBinder?  PowerBinder is a way to string together collections of any slash commands in the game.  A large and growing number of slash commands are supported directly via configuration dialogs, but you can manually add literally any slash command.
+
+_**<sup>(NOTE: One thing to know right up front -- a given keybind can only activate one actual in-game power.  This is a hard limit set by the game.  There are some few workarounds and hacks to get around this in some cases, but for the most part, though PowerBinder will allow you to create keybinds with multiple power invocations, they probably won't work as you expect.  We'll get into this in more detail on the PowerBinder wiki page.)</sup>**_
+
+So let's take a look at it.  Go ahead and poke the PowerBinder button to open PowerBinder:
 
 ![image](https://github.com/user-attachments/assets/7172179f-b451-4180-b833-203420104da2)
 
@@ -56,7 +66,9 @@ Now we can see our three steps in the list.  At the bottom, the Bind String is d
 
 ![image](https://github.com/user-attachments/assets/848bed21-38bf-4331-a718-6815f346ddda)
 
-You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.  _(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)_
+You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.
+
+_**<sup>(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)</sup>**_
 
 The only thing left to do is set up a Bind Key.  Let's make this Simple Bind use Ctrl-S -- go ahead and click the Bind Key Button, and hit <kbd>CTRL</kbd><kbd>S</kbd>.  Click "OK" and you should be ready to try out your bind!
 
@@ -64,17 +76,17 @@ If you haven't done so in a bit, go ahead and save your Profile so you don't los
 
 Then, click the "Write Binds" button to write your binds out.  If you haven't read the [Getting Started with BindControl](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide yet, go ahead and check that out for more details about using the Key Binding dialog and the Write Binds button, and how to load your binds into City of Heroes.
 
-Go ahead and load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
+So, load your binds (using the Binds Reset key, or by pasting the supplied "/bindloadfile..." text into the chat input in-game).
 
-And now, let's try it out!  Hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should change into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green.
+And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your character should switch into Supergroup Mode, changing to your fourth costume with the "Fireworks" emote, and the color of the on-screen window should change to green.
 
 ### What next?
 
-We have an exciting and fun way to get into Supergroup Mode now, but eventually we'll want to get back into normal mode.  Let's take a look at the buttons to the right of our new Simple Bind:
+We have an exciting and fun way to get into Supergroup Mode now, but eventually we'll want to get back into normal mode.  Let's make another Simple Bind to change us back.  First, though, take a look at the buttons to the right of our new Simple Bind:
 
 ![image](https://github.com/user-attachments/assets/d0bd354e-8dc3-4b3c-b9e4-f90a9d1642fc)
 
-With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting a new bind from scratch to get back out of Supergroup Mode, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
+With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting a new bind from scratch, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
 
 ![image](https://github.com/user-attachments/assets/d2586071-cbee-4236-82b5-395d03fd6690)
 
@@ -84,7 +96,7 @@ And just like that, we have two Simple Binds.  BindControl will leave the Bind K
 
 This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
 
-You can select a step and click the "Edit" button to change it, or just double-click the step in the list.  Let's make the following changes:
+You can select a step and click the "Edit" button to change it, or just double-click the step in the list.  Make the following changes:
 
 * SuperGroup mode to "Off"
 * Costume Change to costume 1, no emote
@@ -95,6 +107,8 @@ Once you're done, click "OK" and you should see the changes in the new bind.  Le
 ![image](https://github.com/user-attachments/assets/9ce0a083-a9a0-4010-954f-d9e5b2337264)
 
 Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and UI color, with those two keybinds.
+
+_**<sup>(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming these keybinds faster than that will toggle Supergroup Mode and change the window color but refuse to change costumes.)</sup>**_
 
 And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibilities -- there's a lot more to it, which we'll explore in a separate page.  But that's the general idea:
 
@@ -107,7 +121,7 @@ And that's Simple Binds.  Of course, we've just touched on PowerBinder's possibi
 
 ## Complex Binds
 
-It might have occurred to you that for something like in and out of Supergroup Mode, it seems wasteful to use two separate keys.  What we'd really like is to be able to toggle these two states with the same keybind.  Enter Complex Binds.
+It might have occurred to you that for dropping in and out of Supergroup Mode, even with the extra functionality the Simple Binds give, it seems wasteful to use two separate keys.  What we'd really like is to be able to toggle these two states with the same keybind.  Enter Complex Binds.
 
 Go ahead and poke the "New Complex Bind" button and name it "Supergroup Mode Toggle" and you'll see a new blank Complex Bind show up:
 
@@ -116,7 +130,7 @@ Go ahead and poke the "New Complex Bind" button and name it "Supergroup Mode Tog
 This should look familiar, but different.  New things to notice:
 
 * The contents field is labeled "Step 1"
-* The contents field has a red "X" button next to the PowerBinder button
+* The contents field has a red "X" deletion button next to the PowerBinder button
 * There is a new "Add Step..." button at the bottom of the bind.
 
 Complex binds have one or more steps (usually more, as a one-step Complex Bind might as well be a Simple Bind).  Each step is a complete and separate PowerBinder configuration.  The entire Complex Bind, however, has just one Bind Key.
@@ -127,7 +141,7 @@ We're not wanting to do anything too crazy, though.  Let's replicate the functio
 
 ![image](https://github.com/user-attachments/assets/5427148f-4f74-4e92-9574-ecc33a911999)
 
-Now, the magic.  Click the "Add Step..." button, and a second PowerBinder configuration should appear:
+Now, the magic.  Click the "Add Step..." button, and a "Step 2" line should appear:
 
 ![image](https://github.com/user-attachments/assets/5efb29a4-e0dc-4a74-ba35-6965f9d86db3)
 
@@ -139,8 +153,15 @@ Now, all that's left is to give it a keybinding and try it out.  Poke the Bind K
 
 Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
 
-It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggle your Supergroup Mode, switch between your two costumes, and change the window/ui color to match your current mode.  _(NOTE:  the game prevents you from changing costumes more often than every 15 seconds, so spamming this keybind will toggle Supergroup Mode and change the window color but refuse to change costumes any faster.)_
+It should now be that repeated presses of <kbd>CTRL</kbd><kbd>T</kbd> will toggle your Supergroup Mode, switch between your two costumes, and change the window/ui color to match your current mode.  Remember the game will only let you change costumes once every 15 seconds.
 
-Despite the name, that's really all there is to Complex Binds -- they are basically a series of Simple Binds that execute in rotation, tied to a single Bind Key.
+That's really all there is to Complex Binds -- they are basically a series of Simple Binds that execute in rotation, tied to a single Bind Key.
+
+Some ideas on what you might use a Complex Bind for:
+* Buffing or healing rotation -- put several buffs on separate steps, and serially buff your target with repeated presses of the bind key
+* Similarly, an opening rotation for DPS that fires off self-buffs and cooldowns and finally launches an attack
+* Make a rotation of snarky "/say" texts that happen with your Taunt power
+
+Use your imagination - there's a lot of fun and interesting functional and RP things you can do with these.
 
 ## Buffer Binds _(coming soon)_
