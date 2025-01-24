@@ -166,15 +166,16 @@ Use your imagination - there's a lot of fun and interesting functional and RP th
 
 ## Buffer Binds
 
-Finally, there's Buffer Binds.  Buffer Binds are a system for buffing and healing your teammates and/or pets with repeated presses of a single key per target.  They resemble Complex Binds in that multiple presses of a key rotate through a series of actions, but they're focused on targeting and on activating powers, without the complexity of PowerBinder getting involved.
+Finally, there's Buffer Binds.  Buffer Binds are a system for buffing and healing your teammates and/or pets with repeated presses of a single key per target.  Like a Complex Bind, it's a series of steps that get executed in rotation with multiple presses of the bound key.  The advantage of Buffer Binds over Complex Binds is organizational -- you can create one buff rotation, and assign it to multiple keys, one for each teammate and/or pet.
+
+To do this with Complex Binds, you'd need to make up to fourteen different separate Complex Binds, one for each teammate and pet you wanted to buff.  If you wanted to change the rotation around, you'd need to change it in up to fourteen different separate Complex Binds.  A Buffer Bind set keeps the rotation configuration in one place, and lets you bind multiple keys to it for multiple targets.
 
 Let's go ahead and look at the interface for creating a Buffer Bind set.  Click on the "New Buffer Bind" button, and enter a name for your new bind, like "Pre-Combat Buffing" -- a new Buffer Bind set will be added to your Custom Binds list:
 
 ![image](https://github.com/user-attachments/assets/8405f180-2e86-49de-9f88-02203db501f2)
 
-There's a lot going on there, but let's take it a bit at a time.  First, let's understand what a Buffer Bind set does.  Like a Complex Bind, it's a series of steps that get executed in rotation with multiple presses of the bound key.  The advantage of Buffer Binds over Complex Binds is organizational -- you can create one buff rotation, and assign it to multiple keys, one for each teammate and/or pet.
+There's a lot going on there, but let's take it a bit at a time.
 
-To do this with Complex Binds, you'd need to make up to fourteen different separate Complex Binds, one for each key you wanted to bind, differing only in the initial targeting setup.  If you wanted to change the rotation around, you'd need to change it in up to fourteen different separate Complex Binds.
 
 
 
