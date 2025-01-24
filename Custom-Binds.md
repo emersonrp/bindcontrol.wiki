@@ -176,6 +176,14 @@ Let's go ahead and look at the interface for creating a Buffer Bind set.  Click 
 
 There's a lot going on there, but let's take it a bit at a time.
 
+First, take note of the four fields that are labeled "Optional chat/emote...".  If you want to announce what you're doing at any or all steps, you can put a chat command in there that will happen with the targeting or power activation.  For example, for the initial "when selecting target" field, something like <code>say Buffing you up, $target - stay close!</code> might be appropriate, or not, depending on how you feel about chat spam.
+
+Note that each of those fields has a PowerBinder button -- you can, in principle, put an entire PowerBinder string in there, including emotes, costume changes, or whatever floats your boat.  Typically, though, you just want a basic "say" or "team" chat command, if anything at all.
+
+On the right side, you'll see three buttons for selecting buff powers.  Clicking on one of those will pop up a power-picker menu.  The powers presented are dependent on your Primary, Secondary, Epic, and Power Pool picks in the "General" tab:
+
+![image](https://github.com/user-attachments/assets/d1e39cf8-939a-4efc-a491-d3f356acd833)
+
 
 
 
