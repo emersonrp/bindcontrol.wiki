@@ -43,3 +43,10 @@ These binds are initially set to the game's default settings for them, but you c
 * **Pop up QuickChat menu**:  The QuickChat menu is the popup menu that appears when you click on the little "speech bubble" icon at the right of the chat input field, that contains a hierarchical menu of emotes, as well as menu items for adjusting your character's notoriety.
 
 ![Quickchat2](https://github.com/user-attachments/assets/0c281477-6281-4ebe-8e38-44f3b5e18fb8)
+
+
+## The Rest
+
+<img width="876" height="209" alt="image" src="https://github.com/user-attachments/assets/763e8907-5eab-45fe-8413-4a46e1a3a29d" />
+
+Below, there's a selection of interesting and useful keybinds you might want to tinker with, covering game client functionality, setting your character's status, and various social actions.  These are just some of the most often-used binds, but many many more options are available when we get to "Custom Binds" and PowerBinder.
