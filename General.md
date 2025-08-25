@@ -1,35 +1,33 @@
-![BC3](https://github.com/user-attachments/assets/72120f7a-7fba-40f5-93ef-b08e692f1438)
+<img width="986" height="993" alt="BCProfile2" src="https://github.com/user-attachments/assets/7ee79d36-c556-4b1b-bbea-2bbe6f76e45e" />
 
 If you started with the [Getting Started with Bindcontrol](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide, you've seen the General tab already, but let's go over it in more depth.
 
+## Top Bar
+
+<img width="877" height="66" alt="image" src="https://github.com/user-attachments/assets/d22c2bf9-4ef7-444f-af49-3fdd113d33c2" />
+
+The top bar is where you set up the most basic information about the character this Profile is for.  You can choose the character's Alignment, Origin, Archetype, and what Server you're playing on.
+
+Alignment and Origin are basically cosmetic, so you can see more clearly at a glance which character you're working with.
+
+Archetype sets up what Primary, Secondary, and Epic powersets are available.  This will become important later when we're working with Custom Binds.
+
+Server selects whether you're on Homecoming or Rebirth.  This affects Archetype selection, powersets, Incarnate Powers, and several other under-the-hood functions.
+
 ## Powers Box
 
-![image](https://github.com/user-attachments/assets/80b8958e-9e43-47aa-b9f5-920ca610732b)
+<img width="439" height="274" alt="image" src="https://github.com/user-attachments/assets/9fa29842-f119-478b-b9b2-01467215d624" />
 
 The Powers box is where you set up the basic information about the character this Profile is being used for.
 
-* The "Alignment" and "Origin" pickers are basically cosmetic, decorating the "Profile" box to make it easier to see at a glance which character you have loaded.
-* The "Archetype" picker sets up a lot of things throughout the UI and functionality of BindControl.  It informs what powers are going to be available when selecting powers for more complicated keybinds.  We'll get into that more in the "Custom Binds" tab, but for now, be sure you have at least the "Archetype" picker set up correctly.
 * The "Primary" and "Secondary" pickers also inform which powers are available in the deeper parts of the BindControl UI, as well as setting up various defaults for Mastermind pets and so forth.
 * Similarly, the "Epic" and "Power Pool" pickers help BindControl decide what powers to make available for binding.  The "Power Pool" pickers don't all need to be filled in, of course, if your character doesn't have four Power Pools -- just set it up to match your actual power picks.
 
-## Incarnate Powers Box
-
-![image](https://github.com/user-attachments/assets/78705e90-6b63-411e-8826-c2010fe787cc)
-
-IF your characters is max-level, you'll want to fill in the Incarnate Powers you usually have slotted.  This, again, will inform BindControl of what powers to make available for binding, down in the Custom Binds tab and other places.
-
-_(NOTE:  In a future revision of BindControl, it's planned to make reslotting sets of Incarnate Powers possible with keybinds, and this UI will change at that point.  For now, BindControl assumes you use one set of Incarnate powers all the time.  It's in principle possible to make multiple Profiles that differ only in their Incarnate Power picks, and switch between them with keybinds.  We'll cover this in the discussion of the Custom Binds tab.)_
-
 ## Typing Notifier
 
-![image](https://github.com/user-attachments/assets/bad1c619-e0bd-4e6e-b1d4-6435b4922917)
+<img width="416" height="42" alt="image" src="https://github.com/user-attachments/assets/59d547a6-1224-4a6c-af97-74ecff9ebc03" />
 
 The Typing Notifier is a small quality-of-life hack for when you're chatting with friends and teammates.  If enabled, the "Start Chat" bind will place an idle message, "typing" by default, over your character's head when you start a new chat.  This can often alleviate confusion when someone goes idle for a short while, by letting everyone around know that they're currently typing something, not afk or disconnected.
-
-If you enable the Typing Notifier, "Start Chat" becomes "Start Chat (with Notifier)" -- this is the only keybind that currently supports the Notifier, though it's possible other binds will support it in a future release of BindControl.
-
-![image](https://github.com/user-attachments/assets/cd775851-a3b5-409c-bfe1-82559f4e98bf)
 
 ## Chat Binds
 
