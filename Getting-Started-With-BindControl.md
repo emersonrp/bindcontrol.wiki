@@ -8,17 +8,17 @@ If, instead, you cloned the git repository or downloaded a source code archive, 
 
 BindControl should start up, and present you with the choice to start a new profile, or load an existing one:
 
-![BC1](https://github.com/user-attachments/assets/b369acf0-7d65-4b7b-9627-770e9038cbdd)
+<img width="986" height="993" alt="BCStart" src="https://github.com/user-attachments/assets/c5f79f88-3bd1-47aa-8b78-aaedee8a5c69" />
 
 Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
 
 Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
 
-![BC2](https://github.com/user-attachments/assets/37630535-a00e-41c3-bd35-39ef54e295c8)
+<img width="986" height="993" alt="BCProfile" src="https://github.com/user-attachments/assets/59646231-39f4-483c-9135-9875debbe5f2" />
 
-You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Mastermind Hero, with Beast Mastery and Cold Domination.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately, and if you're a max-level character, set up your Incarnate Powers.
+You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Blaster Hero, with Archery and Atomic Manipulation.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately.
 
-![BC3](https://github.com/user-attachments/assets/72120f7a-7fba-40f5-93ef-b08e692f1438)
+<img width="986" height="993" alt="BCProfile2" src="https://github.com/user-attachments/assets/2d0d2b14-5640-4723-803f-bfaa1980e3fb" />
 
 Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd><kbd>S</kbd> (<kbd>Cmd</kbd><kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
