@@ -31,11 +31,11 @@ The Typing Notifier is a small quality-of-life hack for when you're chatting wit
 
 ## Chat Binds
 
-![image](https://github.com/user-attachments/assets/4b402064-f0a3-44d1-8de9-324debe533cd)
+<img width="378" height="198" alt="image" src="https://github.com/user-attachments/assets/dc1fa416-9d87-4133-97d3-c477cc3ce058" />
 
 These binds are initially set to the game's default settings for them, but you can change them here if it suits you.  They include:
 
-* **Start Chat (optionally with Typing Notifier)**:  this will activate the chat input, ready for you to type into the currently-selected chat channel.  The Typing Notifier will display over your head, if it's enabled.
+* **Start Chat**:  this will activate the chat input, ready for you to type into the currently-selected chat channel.  The Typing Notifier will display over your head, if it's enabled.
 * **Start Chat (with "/")**:  this will activate the chat input and pre-fill it with a single "/".  This function is usually bound to the "/" key, so that you can start typing in slash commands directly, instead of having to activate chat and then type the initial "/" of the slash command.  This saves just one keystroke each time but is a nice quality of life function for people who use slash commands a lot.
 * **Begin Emote**:  Similarly, this activates the chat input and pre-fills it with "/em", speeding up the entry of freeform emote strings.  RP players like this bind a lot.
 * **AutoReply to incoming /tell**: this will start a /tell back to the last person that sent you a /tell.  This makes private chats simpler and quicker.  Remember to make sure your reply is going where you think it is -- it's easy to forget or not notice who actually sent you the last /tell you received.  Recall also that some keybinds will send you a /tell from yourself!
