@@ -55,5 +55,5 @@ This section features a grab-bag of a few interesting things you might want to b
 * **Return to Game**: closes all "non-essential" windows.
 * **Sheathe Weapons**: puts away any drawn weapon.
 * **Try to get Unstuck**: tries to free your character if you are stuck on map geometry.
-* **Answer Yes to Dialog**: closes any yes/no dialog as if you had clicked the "Yes" button.
-* **Answer No to Dialog**: closes any yes/no dialog as if you had clicked the "No" button.
+* **Answer Yes to Dialog**: closes any dialog as if you had clicked the "Yes" or "Accept" or "OK" button.
+* **Answer No to Dialog**: closes any dialog as if you had clicked the "No" or "Cancel" or "OK" button.
