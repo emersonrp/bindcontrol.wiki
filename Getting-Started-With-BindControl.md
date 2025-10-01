@@ -41,7 +41,7 @@ The "Binds Reset Key" is an important thing to know.  Some of the more complicat
 
 Each of the other checkboxes and fields on the "General" tab alter the behavior of BindControl in minor ways.  Hovering over the checkboxes and fields will show tooltips with more information, or check the Manual (under the "Help" menu) for more detailed information.  For now, I recommend you leave them set to the defaults.
 
-The other two tabs, "Controller" and "Debug" can be left alone for now.  Check the Manual for more information on what's in there.
+The other two tabs, Controller and Debug, can be left alone for now.  Check the Manual for more information on what's in there.
 
 Go ahead and hit "OK" to apply any changes you made and close the Preferences Dialog.
 
