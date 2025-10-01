@@ -43,13 +43,19 @@ To keep you from needing to count and keep track, the binds will give you feedba
 
 Finally, the "Reset Team Rotation" key will return the binds to thinking you are solo, and in "No Spot", which is useful when you leave a group or just want to reset the scheme and reconfigure it.
 
-## Helpful Binds
+## Miscellaneous Helpful Binds
 
-![image](https://github.com/user-attachments/assets/aeb44049-2fbe-4d50-9bc6-3d71a356d80d)
+<img width="247" height="352" alt="Miscellaneous Helpful Binds" src="https://github.com/user-attachments/assets/a431f95f-e964-4d23-b477-bb0356304612" />
 
 This section features a grab-bag of a few interesting things you might want to bind a key to.
 
-* **Quit to Desktop**:  begins the countdown to exiting, just like selecting "Exit to Desktop" from the in-game menu, except currently with a longer countdown.
-* **Invite Target to Group**:  sends an /invite to whomever you have targeted.
-* **Toggle FPS Display**:  turns on and off the in-game FPS display.
-* **Toggle Netgraph Display**:  turns on and off the in-game Netgraph display.
+* **Assist Target**: changes your target to whatever your current target is targeting.
+* **Show Coordinates**: displays your character's current in-game coordinates in the chat window.
+* **Interact**: activates / interacts with the current target, similar to left-clicking on it.
+* **Main Menu**: opens the main menu.
+* **Release to Hospital**: release to the hospital if you are defeated.
+* **Return to Game**: closes all "non-essential" windows.
+* **Sheathe Weapons**: puts away any drawn weapon.
+* **Try to get Unstuck**: tries to free your character if you are stuck on map geometry.
+* **Answer Yes to Dialog**: closes any yes/no dialog as if you had clicked the "Yes" button.
+* **Answer No to Dialog**: closes any yes/no dialog as if you had clicked the "No" button.
