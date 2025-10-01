@@ -21,7 +21,7 @@ The "Keep Existing / Default Tray Binds" checkbox is for advanced use, and you'l
 
 ## Combined Team / Pet Select
 
-<img width="395" height="352" alt="Combined Team / Pet Select" src="https://github.com/user-attachments/assets/d160b93d-d98f-4ed5-84fb-0459c2c948a2" />
+<img width="405" height="359" alt="Combined Team / Pet Select" src="https://github.com/user-attachments/assets/d4c03d3e-8704-4a1d-9a6f-8721775b5ce3" />
 
 The Combined Team / Pet Select binds allow you to assign keys to each party "slot" and select among teammates and pets with that key.  This works with the "Team / Pet Select Mode" picker to define how these keys act.
 
