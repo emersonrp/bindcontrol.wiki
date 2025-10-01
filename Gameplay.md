@@ -29,7 +29,7 @@ For instance, if you choose the Select Mode "Teammates, then pets", and then ass
 
 ## Team Select
 
-![image](https://github.com/user-attachments/assets/0e6c94a5-1a92-4e3b-8132-f78c07c2af32)
+<img width="281" height="351" alt="Team Select" src="https://github.com/user-attachments/assets/b359b26b-c07f-4da5-bf3b-3a79d9ca0128" />
 
 The Team Select binds are a bit more complicated to set up and use, but are extremely useful if your playstyle involves selecting each member of your team in rotation.  The core of the binds are "Select Previous Teammate" and "Select Next Teammate" which will cycle through your party in either direction, wrapping around at either end.
 
