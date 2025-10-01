@@ -27,9 +27,11 @@ Go ahead and save the profile now, either from the "Profile" menu at the top, or
 
 Let's start out by checking a couple of things we want set up correctly from the get-go.  From the "Profile" menu, select the "Preferences" menu item:
 
-![BC5](https://github.com/user-attachments/assets/fe2a7d6f-6849-42fa-99cc-9cac81700db8)
+<img width="509" height="425" alt="Untitled" src="https://github.com/user-attachments/assets/6cef93cd-0208-4ab5-86c6-e1fe9ba685de" />
 
-The top two entries have to do with your Homecoming installation.  If your game is installed at the standard location, `C:\Games\Homecoming`, everything will look fine.  If your game is installed somewhere else, the top "Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  Also, make sure the "Game Language" picker is correct for your game install.
+The top three entries have to do with your Homecoming and/or Rebirth installation.  These are used to install popmenus, either from the Popmenu Editor, or as a feature of some of the keybind schemes.  These settings are optional, but if you try to use a feature of BindControl that requires them, you'll get a warning at that time.
+
+Let's go ahead and set these up.  If your Homecoming game is installed at the standard location, `C:\Games\Homecoming`, everything will look fine.  If your game is installed somewhere else, the top "Homecoming Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  The process is the same for the Rebirth location.  You can fill out either, both, or neither of these fields.  Also, make sure the "Game Language" picker is correct for your game install.
 
 The "Base Binds Directory" field selects where BindControl writes your keybind files.  Because of limitations in the game client, it's recommended to keep this path as short as possible.  The default location is `C:\coh\`.  You can pick any place, but know that if you choose a long path like `C:\Users\username\Games\Homecoming\keybinds\`, you'll end up with frustrating errors later when using some of BindControl's features.
 
