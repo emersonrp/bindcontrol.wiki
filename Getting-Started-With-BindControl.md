@@ -8,7 +8,7 @@ If, instead, you cloned the git repository or downloaded a source code archive, 
 
 BindControl should start up, and present you with the choice to start a new profile, load an existing one, or import a build file:
 
-<img width="1142" height="934" alt="Untitled" src="https://github.com/user-attachments/assets/09343cc4-134e-4517-9c13-399b678e600f" />
+<img alt="Untitled" src="https://github.com/user-attachments/assets/09343cc4-134e-4517-9c13-399b678e600f" />
 
 Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
 
