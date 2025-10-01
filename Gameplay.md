@@ -1,6 +1,4 @@
 
-_Note:  The Gameplay page has been redesigned somewhat, and this page needs updating.  Most of the information, though, is still useful._
-
 The Gameplay tab contains several sets of possible keybinds that affect core areas of gameplay -- the power trays, teammate and pet selection, and some helpful functions that didn't belong anywhere else.  Let's take a look:
 
 <img alt="Gameplay Tab" src="https://github.com/user-attachments/assets/f3fef1c2-0c3a-4705-8947-993c021f9582" />
