@@ -29,7 +29,7 @@ Let's start out by checking a couple of things we want set up correctly from the
 
 <img width="509" height="425" alt="Untitled" src="https://github.com/user-attachments/assets/6cef93cd-0208-4ab5-86c6-e1fe9ba685de" />
 
-The top three entries have to do with your Homecoming and/or Rebirth installation.  These are used to install popmenus, either from the Popmenu Editor, or as a feature of some of the keybind schemes.  These settings are optional, but if you try to use a feature of BindControl that requires them, you'll get a warning at that time.
+The top three entries have to do with your Homecoming and/or Rebirth installation.  These are used to install popmenus, either from the Popmenu Editor, or as a feature of some of the keybind schemes.  These settings are optional, but if you try to use a feature of BindControl that requires them, you'll get a warning if they're not set up as needed.
 
 Let's go ahead and set these up.  If your Homecoming game is installed at the standard location, `C:\Games\Homecoming`, everything will look fine.  If your game is installed somewhere else, the top "Homecoming Game Directory" field will probably be highlighted in red.  In this case, go ahead and hit the little "..." button to the right of the field and select the directory where Homecoming is installed.  The process is the same for the Rebirth location.  You can fill out either, both, or neither of these fields.  Also, make sure the "Game Language" picker is correct for your game install.
 
