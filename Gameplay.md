@@ -7,7 +7,7 @@ The Gameplay tab contains several sets of possible keybinds that affect core are
 
 ## Power Tray Buttons
 
-![image](https://github.com/user-attachments/assets/612c3506-a49f-44d6-9157-7a9c058921b4)
+<img width="706" height="228" alt="Power Tray Buttons" src="https://github.com/user-attachments/assets/e0b31dce-75e1-4dfc-bb04-024bce1d5c33" />
 
 The Power Tray Buttons section at the top allows you to rebind the keys that are used to trigger the icons in the first three trays, as well as in the server tray.  Most people aren't going to use this, as they're used to and happy with the default binds that the game assigns to these trays, but BindControl lets you reassign individual keys or whole rows, just in case you want to do this.
 
