@@ -6,9 +6,9 @@ If you downloaded one of the binary releases, you'll just want to double-click o
 
 If, instead, you cloned the git repository or downloaded a source code archive, it's just as easy -- assuming you have Python and wxPython correctly set up (see the [instructions in the README](https://github.com/emersonrp/bindcontrol/blob/main/README.md#running-from-source) for more info), you should be able to double-click on `BindControl.py` at the top level, or, at the command line, run `python BindControl.py` from inside the bindcontrol directory.
 
-BindControl should start up, and present you with the choice to start a new profile, or load an existing one:
+BindControl should start up, and present you with the choice to start a new profile, load an existing one, or import a build file:
 
-<img width="986" height="993" alt="BCStart" src="https://github.com/user-attachments/assets/c5f79f88-3bd1-47aa-8b78-aaedee8a5c69" />
+<img width="1142" height="934" alt="Untitled" src="https://github.com/user-attachments/assets/09343cc4-134e-4517-9c13-399b678e600f" />
 
 Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is a collection of keybinds that can be loaded as a group.  The typical case is that you'll want to use one Profile per character, but advanced users might end up using Profiles for different Archetypes, different specs, or as a basis for a complicated modular keybind system.
 
