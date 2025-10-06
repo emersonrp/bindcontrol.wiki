@@ -34,7 +34,7 @@ _**<sup>(NOTE: One thing to know right up front -- a given keybind can only acti
 
 So let's take a look at it.  Go ahead and poke the PowerBinder text field to open PowerBinder:
 
-<img width="657" height="580" alt="PowerBinder" src="https://github.com/user-attachments/assets/3b917c06-cf73-4f09-bb11-03f7729f5c7f" />
+<img alt="PowerBinder" src="https://github.com/user-attachments/assets/3b917c06-cf73-4f09-bb11-03f7729f5c7f" />
 
 The PowerBinder dialog consists of a list of commands to be performed when the Bind Key is pressed.  You can add any number of commands, within certain limits imposed by the game.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding some commands.
 
@@ -198,7 +198,12 @@ Also note that the second buff, as well as any further ones, have a red "X" to t
 
 So new we have a buff rotation, then what do we do with it?  Now it's time to assign buff keys to teammates and/or pets:
 
-<img width="761" height="198" alt="image" src="https://github.com/user-attachments/assets/8c70c357-a4d9-40ca-9617-44191f8b5348" />
+<img alt="image" src="https://github.com/user-attachments/assets/8c70c357-a4d9-40ca-9617-44191f8b5348" />
 
-You can turn on or off whether team and/or pet binds are enabled at all, or just don't assign any of them that you don't want to use.  Let's go ahead and assign ALT + the function keys to your teammates.  Poke the first teammate button, and in the KeySelect dialog that comes up, type <key>ALT</key><key>F1</key>, then click "OK" to close the dialog.  Go ahead and fill out the rest of the team buttons with <key>F2</key> - <key>F8</key>.
+You can turn on or off whether team and/or pet binds are enabled at all, or just don't assign any of them that you don't want to use.  Let's go ahead and assign ALT + the function keys to your teammates.  Poke the first teammate button, and in the KeySelect dialog that comes up, type <kbd>ALT</kbd><kbd>F1</kbd>, then click "OK" to close the dialog.  Go ahead and fill out the rest of the team buttons with <kbd>F2</kbd> - <kbd>F8</kbd>.
 
+<img alt="image" src="https://github.com/user-attachments/assets/eeb67dcc-5835-464e-b36b-c17ddcc5cde2" />
+
+Go ahead and save your Profile, and let's try this out!  Write Binds, and load them into the game as usual.  Now, assuming you're not currently in a team,  it should be that pressing <kbd>ALT</kbd><kbd>F1</bkd> will select yourself, as team member 1, and then subsequent presses will apply your buffs, one at a time.  If you want to get into a team, you can test out that the other keys work for other team members.
+
+And that's Buffer Binds.  They can be useful for simplifying and clarifying power rotations for support and healing Archetypes.
