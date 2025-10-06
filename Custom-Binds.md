@@ -92,15 +92,15 @@ We have an exciting and fun way to get into Supergroup Mode now, but eventually 
 
 With these buttons, you can delete, rename, duplicate, or export a bind.  Instead of starting a new bind from scratch, let's click the third button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
 
-![image](https://github.com/user-attachments/assets/d2586071-cbee-4236-82b5-395d03fd6690)
+<img alt="image" src="https://github.com/user-attachments/assets/c47cdc4a-9cdb-46c8-ae6a-b1ef9ae76b56" />
 
 And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder by clicking on the field in the new bind, and change around our three commands.
 
-![image](https://github.com/user-attachments/assets/3566dd72-ae9d-4ad4-bb73-df7d1cede74f)
+<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/0b2eb368-13ac-4010-977a-507c174b8479" />
 
 This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
 
-You can select a step and click the "Edit" button to change it, or just double-click the step in the list.  Make the following changes:
+You can select a command and click the "Edit" button to change it, or just double-click the command in the list.  Make the following changes:
 
 * SuperGroup mode to "Off"
 * Costume Change to costume 1, no emote
@@ -108,7 +108,7 @@ You can select a step and click the "Edit" button to change it, or just double-c
 
 Once you're done, click "OK" and you should see the changes in the new bind.  Let's poke the "Bind Key" button, and assign it Ctrl-O.
 
-![image](https://github.com/user-attachments/assets/9ce0a083-a9a0-4010-954f-d9e5b2337264)
+<img width="1106" height="244" alt="image" src="https://github.com/user-attachments/assets/6ecaaf67-38ea-4bff-af91-9dc7f4d9dcd1" />
 
 Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and window color, with those two keybinds.
 
