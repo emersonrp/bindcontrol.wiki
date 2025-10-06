@@ -60,15 +60,15 @@ Now we see the two commands we've added in the list.  The buttons on the right s
 
 ![image](https://github.com/user-attachments/assets/7e571651-c1cc-4679-84e2-7b88afe6f5db)
 
-This step enables us to change the overall color of the game's windows and UI.  The border around the box on the left shows what color the picker is currently set to.  Let's say your supergroup colors feature green.  Set the dialog's sliders to R: 0, G: 255, B: 0, A: 255, and take a look at the border of the box:
+This command enables us to change the overall color of the game's windows and UI.  The border around the box on the left shows what color the picker is currently set to.  Let's say your supergroup colors feature green.  Set the dialog's sliders to R: 0, G: 255, B: 0, A: 255, and take a look at the border of the box:
 
 ![image](https://github.com/user-attachments/assets/b094ec59-b15a-4a40-b23a-30de746bd101)
 
-Go ahead and click "OK" to add this step.
+Go ahead and click "OK" to add this command.
 
-![image](https://github.com/user-attachments/assets/31c8910d-21e3-4b1e-889a-7b551d82ecc7)
+<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/2e8a3bae-7cce-4a3c-b8da-571e5cfd1379" />
 
-Now we can see our three steps in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
+Now we can see our three commands in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  We can also see the length of the Bind String.  This becomes an important consideration for very complicated binds, but we don't have to worry about it for this one.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
 ![image](https://github.com/user-attachments/assets/848bed21-38bf-4331-a718-6815f346ddda)
 
