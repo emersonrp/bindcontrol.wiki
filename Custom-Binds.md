@@ -170,9 +170,13 @@ Use your imagination - there's a lot of fun and interesting functional and RP th
 
 ## Buffer Binds
 
-Finally, there's Buffer Binds.  Buffer Binds are a system for buffing and healing your teammates and/or pets with repeated presses of a single key per target.  Like a Complex Bind, it's a series of steps that get executed in rotation with multiple presses of the bound key.  The advantage of Buffer Binds over Complex Binds is organizational -- you can create one buff rotation, and assign it to multiple keys, one for each teammate and/or pet.
+Buffer Binds are a system for selecting, buffing, and healing your teammates and/or pets with repeated presses of a single key per target.  Like a Complex Bind, it's a series of steps that get executed in rotation with multiple presses of the bound key.  The advantage of Buffer Binds over Complex Binds is organizational -- you can create one buff rotation, and assign it to multiple keys, one for each teammate and/or pet.
 
-To do this with Complex Binds, you'd need to make up to fourteen different separate Complex Binds, one for each teammate and pet you wanted to buff.  If you wanted to change the rotation around, you'd need to change it in up to fourteen different separate Complex Binds.  A Buffer Bind set keeps the rotation configuration in one place, and lets you bind multiple keys to it for multiple targets.
+To do this with Complex Binds, you'd need to make up to fourteen different separate Complex Binds, one for each teammate and pet you wanted to buff.  If you wanted to change the rotation around, you'd need to change it in up to fourteen different separate Complex Binds.  A Buffer Bind lets you keep the rotation configuration in one place, and lets you bind multiple keys to it for multiple targets.
+
+When using a Buffer Bind, the first press of a key assigned to a teammate or pet will select that target.  The second press will execute the first buff power you have configured.  Additional presses will execute each power you've added to the bind, and finally will "wrap around" back to selecting the target.  In this way, with rapid taps on keys, you can quickly apply a set of buffs to your entire team.
+
+### How it works
 
 Let's go ahead and look at the interface for creating a Buffer Bind set.  Click on the "New Buffer Bind" button, and enter a name for your new bind, like "Pre-Combat Buffing" -- a new Buffer Bind set will be added to your Custom Binds list:
 
@@ -180,11 +184,9 @@ Let's go ahead and look at the interface for creating a Buffer Bind set.  Click 
 
 There's a lot going on there, but let's take it a bit at a time.
 
-First, take note of the four fields that are labeled "Optional chat/emote...".  If you want to announce what you're doing at any or all steps, you can put a chat command in there that will happen with the targeting or power activation.  For example, for the initial "when selecting target" field, something like <code>say Buffing you up, $target - stay close!</code> might be appropriate, or not, depending on how you feel about chat spam.
+First, note the fields at the top prefaced by the title "On select, tell:" -- with these fields, you can choose to send a message to the target, your team, or the local channel when you first press the bind to select the target.  If you don't want to do this at all, just leave the contents field blank. 
 
-Note that each of those fields has a PowerBinder button -- you can, in principle, put an entire PowerBinder string in there, including emotes, costume changes, or whatever floats your boat.  Typically, though, you just want a basic "say" or "team" chat command, if anything at all.
-
-On the right side, you'll see three buttons for selecting buff powers.  Clicking on one of those will pop up a power-picker menu.  The powers presented are dependent on your Primary, Secondary, Epic, and Power Pool picks in the "General" tab:
+Below that, you can see another line, starting with "On buff, tell:" -- these fields work like the ones above -- when you cast this buff, you can send a tell to your target, your team, or the local channel announcing what is happening.  If you feel this is too spammy, again, you can just leave the contents field blank to skip the /tell.  Then, to the right, probably highlighted in red, is a Power Picker.  Clicking on this button will pop up a hierarchical menu of the powers available to your character, based on the power picks and configuration in the General tab:
 
 ![image](https://github.com/user-attachments/assets/d1e39cf8-939a-4efc-a491-d3f356acd833)
 
