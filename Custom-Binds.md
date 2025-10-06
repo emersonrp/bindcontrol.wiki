@@ -36,9 +36,9 @@ So let's take a look at it.  Go ahead and poke the PowerBinder text field to ope
 
 <img width="657" height="580" alt="PowerBinder" src="https://github.com/user-attachments/assets/3b917c06-cf73-4f09-bb11-03f7729f5c7f" />
 
-The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding some steps.
+The PowerBinder dialog consists of a list of commands to be performed when the Bind Key is pressed.  You can add any number of commands, within certain limits imposed by the game.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding some commands.
 
-Click on the "Add Step" picker, and select "Supergroup Mode" from the list.  It'll pop up a little dialog to configure this step:
+Click on the "Add Command" picker, go to the "Social" submenu, and select "Supergroup Mode" from the list.  It'll pop up a little dialog to configure this step:
 
 ![image](https://github.com/user-attachments/assets/eb3066a6-a9d6-44d0-a284-6de3606f2c8d)
 
@@ -46,9 +46,9 @@ We want this bind to put us into supergroup mode, so let's pick the "On" radio b
 
 You'll see that PowerBinder has added a step to the list:
 
-![image](https://github.com/user-attachments/assets/62bbf9f9-c95a-4a5a-bd31-484bd462cd1f)
+<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/cc3e027d-ed32-4469-8d68-85210035eb6c" />
 
-The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmodeset 1" but let's add a couple more steps to make it interesting.  Click the "Add Step" picker again, and this time select "Costume Change."  For this step, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
+The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmodeset 1" but let's add a couple more commands to make it interesting.  Click the "Add Command" picker again, and this time, adain from the "Social" submenu, select "Costume Change."  For this step, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
 
 ![image](https://github.com/user-attachments/assets/d9f38697-a249-4d8e-9979-d1bade4a361b)
 
