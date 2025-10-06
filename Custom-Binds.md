@@ -212,7 +212,7 @@ And that's Buffer Binds.  They can be useful for simplifying and clarifying powe
 
 The final style of Custom Bind is the Bind Wizard.  The idea here is to simplify creation of binds that <b>could</b> be done by-hand with Simple or Complex Binds, but that might be fiddly or complicated to set up initially.
 
-Currently the only Bind Wizard is the "Incarnate Set" Bind Wizard.  This Wizard allows you to select Incarnate Powers that you want to slot as a set.  Let's look at how that works.  Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which, again, currently has one Wizard to choose from:
+Currently the only option is the "Incarnate Set" Bind Wizard.  This Wizard allows you to select Incarnate Powers that you want to slot as a set.  Let's look at how that works.  Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which, again, currently has one Wizard to choose from:
 
 <img width="386" height="243" alt="image" src="https://github.com/user-attachments/assets/142bc432-a0d0-47a3-b960-b30b5ec90ca2" />
 
@@ -220,11 +220,11 @@ Click the "Incarnate Powers Set" button, and you'll be prompted to give a name t
 
 <img alt="image" src="https://github.com/user-attachments/assets/ab245c29-8b4c-400b-bc15-55932686b2d0" />
 
-With this dialog, you can select powers for any or all Incarnate Slots.  Clicking on any slot will pop up the selection dialog for that slot.  In this dialog you can preview the effects of various powers.  Click "OK" to fill the slot with whatever power you are previewing.
+With this dialog, you can select powers for any or all Incarnate Slots.  Clicking on any slot will pop up the selection dialog for that slot.  In this dialog you can preview the effects of various powers.
 
 <img alt="image" src="https://github.com/user-attachments/assets/48532a37-6dd0-44ba-8a5f-27b20dff4b5a" />
 
-You can select "Disable Slot" from the left side of the dialog if you'd like the keybind to remove whatever power is in that slot.  Any slot that you don't configure will not be affected by the keybind.  After picking powers for some slots, the main dialog will look something like this:
+Click "OK" to fill the slot with whatever power you are previewing.  You can select "Disable Slot" from the left side of the dialog if you'd like the keybind to remove whatever power is in that slot.  Any slot that you don't configure will not be affected by the keybind.  You can right-click a slot to clear any selection.  After picking powers for some slots, the main dialog will look something like this:
 
 <img width="826" height="449" alt="image" src="https://github.com/user-attachments/assets/6d098a0f-696b-401d-a5aa-0ec708b32609" />
 
