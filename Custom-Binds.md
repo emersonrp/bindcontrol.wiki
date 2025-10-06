@@ -30,9 +30,9 @@ So.  Let's get to it.  First up, the "Bind Contents" field, and PowerBinder.
 
 First, what is PowerBinder?  PowerBinder is a way to string together collections of any slash commands in the game.  A large and growing number of slash commands are supported directly via configuration dialogs, but you can manually add literally any slash command.
 
-_**<sup>(NOTE: One thing to know right up front -- a given keybind can only activate one actual in-game power.  This is a hard limit set by the game.  There are some few workarounds and hacks to get around this in some cases, but for the most part, though PowerBinder will allow you to create keybinds with multiple power invocations, they probably won't work as you expect.  We'll get into this in more detail on the PowerBinder wiki page.)</sup>**_
+_**<sup>(NOTE: One thing to know right up front -- a given keybind can only activate one actual in-game power.  This is a hard limit set by the game.  There are some few workarounds and hacks to get around this in some cases, but for the most part, although PowerBinder will allow you to create keybinds with multiple power invocations, they probably won't work as you expect.  We'll get into this in more detail on the PowerBinder wiki page.)</sup>**_
 
-So let's take a look at it.  Go ahead and poke the PowerBinder button to open PowerBinder:
+So let's take a look at it.  Go ahead and poke the PowerBinder text field to open PowerBinder:
 
 ![image](https://github.com/user-attachments/assets/7172179f-b451-4180-b833-203420104da2)
 
