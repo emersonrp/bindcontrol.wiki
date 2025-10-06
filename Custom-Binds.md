@@ -188,8 +188,9 @@ First, note the fields at the top prefaced by the title "On select, tell:" -- wi
 
 Below that, you can see another line, starting with "On buff, tell:" -- these fields work like the ones above -- when you cast this buff, you can send a tell to your target, your team, or the local channel announcing what is happening.  If you feel this is too spammy, again, you can just leave the contents field blank to skip the /tell.  Then, to the right, probably highlighted in red, is a Power Picker.  Clicking on this button will pop up a hierarchical menu of the powers available to your character, based on the power picks and configuration in the General tab:
 
-![image](https://github.com/user-attachments/assets/d1e39cf8-939a-4efc-a491-d3f356acd833)
+<img alt="image" src="https://github.com/user-attachments/assets/449040f6-102d-497a-b8f0-a20fbdd41a86" />
 
+Also take note of the "Add Buff" button below the "On buff, tell:" text.  You can add as many buffs to the rotation as you like.  Each one will require an addition press of a target's bound key.  Let's add one more buff, just to show how that looks.  Poke the "Add Buff" button, and fill out the new line with any /tell configuration you might want, and pick a buff power for it.  It should look something like this (note that since we're using my stalker, the power picks are stupid and not buffs, but the idea should be pretty clear):
 
 
 
