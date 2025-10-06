@@ -16,11 +16,11 @@ Check the blue "Help" buttons to the right of each "New Bind" button for more in
 
 Let's get right into it, and make a new Simple Bind.  Click the "New Simple Bind" button, and you'll be prompted for a name for your bind.  Each bind needs a unique name, but it can be as descriptive as you like, so something like "Full Supergroup Mode" is not unreasonable.  Let's use that name in our example.  Type in the name and press <kbd>Enter</kbd>.
 
-![image](https://github.com/user-attachments/assets/a81a6c35-33b1-4f2c-8950-d9058f7728ed)
+<img alt="New Simple Bind" src="https://github.com/user-attachments/assets/7c1de97d-e994-4708-897f-9802349a040a" />
 
 BindControl has now added a new Simple Bind to your list of Custom Binds.  It's not configured yet, so the "Bind Contents" and "Bind Key" fields are highlighted in red.  We need understand both of those and get them filled out, in order to make the bind work.  The fields are:
 
-* the "Bind Contents" field.  See the little "gear" icon to the right of it?  That will launch PowerBinder, which is a tool for creating a list of slash commands to execute when the Bind Key is pressed.  PowerBinder will help you configure the "payload" for the keybind in a straightforward and intuitive way.  PowerBinder has a lot of features, and we're not going to look at all of them right now, but later you should check the PowerBinder wiki page (_under construction_) for all the details on what it's capable of and how to use it.
+* the "Bind Contents" field.  Clicking anywhere on the field will launch PowerBinder, which is a tool for creating a list of slash commands to execute when the Bind Key is pressed.  PowerBinder will help you configure the "payload" for the keybind in a straightforward and intuitive way.  PowerBinder has a lot of features, and we're not going to look at all of them right now, but later you should check the PowerBinder wiki page (_under construction_) for all the details on what it's capable of and how to use it.
 
 * the "Bind Key" button.  If you came here by way of the [Getting Started with BindControl](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide, you've already used one of these to tinker with the "Start Chat" bind on the General tab.  This is exactly the same.
 
