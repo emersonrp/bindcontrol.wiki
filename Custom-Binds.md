@@ -196,11 +196,11 @@ Also take note of the "Add Buff" button below the "On buff, tell:" text.  You ca
 
 Also note that the second buff, as well as any further ones, have a red "X" to the right to delete that buff from the rotation completely.
 
-So new we have a buff rotation, then what do we do with it?  Now it's time to assign buff keys to teammates and/or pets:
+So we have a buff rotation.  What do we do with it?  Now it's time to assign buff keys to teammates and/or pets:
 
 <img alt="image" src="https://github.com/user-attachments/assets/8c70c357-a4d9-40ca-9617-44191f8b5348" />
 
-You can turn on or off whether team and/or pet binds are enabled at all, or just don't assign any of them that you don't want to use.  Let's go ahead and assign ALT + the function keys to your teammates.  Poke the first teammate button, and in the KeySelect dialog that comes up, type <kbd>ALT</kbd><kbd>F1</kbd>, then click "OK" to close the dialog.  Go ahead and fill out the rest of the team buttons with <kbd>F2</kbd> - <kbd>F8</kbd>.
+You can turn on or off whether team and/or pet binds are enabled at all, or just don't assign any of them that you don't want to use.  Let's go ahead and assign ALT + the function keys to your teammates.  Poke the first teammate button, and in the KeySelect dialog that comes up, type <kbd>ALT</kbd><kbd>F1</kbd>, then click "OK" to confirm the dialog.  Go ahead and fill out the rest of the team buttons with <kbd>F2</kbd> - <kbd>F8</kbd>.
 
 <img alt="image" src="https://github.com/user-attachments/assets/eeb67dcc-5835-464e-b36b-c17ddcc5cde2" />
 
