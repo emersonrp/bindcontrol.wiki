@@ -143,17 +143,17 @@ When the Bind Key is pressed for the first time, Step 1 will execute.  When it's
 
 We're not wanting to do anything too crazy, though.  Let's replicate the functionality of our two Simple Binds in this Complex Bind.  Go ahead and poke the PowerBinder field, and set up the resulting PowerBinder dialog like you did the first Simple Bind.  When you're done and close PowerBinder, you should see this:
 
-<img width="1101" height="132" alt="image" src="https://github.com/user-attachments/assets/b1423883-4082-4d05-b633-bb94be505467" />
+<img alt="image" src="https://github.com/user-attachments/assets/b1423883-4082-4d05-b633-bb94be505467" />
 
 Now, the magic.  Click the "Add Step..." button, and a "Step 2" line should appear:
 
-<img width="1104" height="167" alt="image" src="https://github.com/user-attachments/assets/8b0dcc5e-b739-4c4d-825f-2b8b7658bc33" />
+<img alt="image" src="https://github.com/user-attachments/assets/8b0dcc5e-b739-4c4d-825f-2b8b7658bc33" />
 
 Click on the second step's PowerBinder button, and configure it like your second Simple Bind.
 
 Now, all that's left is to give it a keybinding and try it out.  Poke the Bind Key button, and let's select Ctrl-T for this one.
 
-<img width="1098" height="160" alt="image" src="https://github.com/user-attachments/assets/1108d0fa-cad4-4c52-b134-b378d16ff1e4" />
+<img alt="image" src="https://github.com/user-attachments/assets/1108d0fa-cad4-4c52-b134-b378d16ff1e4" />
 
 Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
 
