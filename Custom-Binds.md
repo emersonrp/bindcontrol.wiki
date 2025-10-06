@@ -1,6 +1,6 @@
 The Custom Binds tab is where much of the deeper power of BindControl lives.  Here, it's possible to make intricate binds, possibly multi-step, that perform approximately any function that's possible within the confines of the game's [slash commands](https://homecoming.wiki/wiki/List_of_Slash_Commands).  Let's take a look at the top of the tab:
 
-![image](https://github.com/user-attachments/assets/a31851f7-9045-4a97-91d2-2513fdeabd11)
+<img width="1143" height="234" alt="image" src="https://github.com/user-attachments/assets/89e0135c-6db2-4671-96c6-c50722336207" />
 
 As you can see, there are three types of binds we can create here, "Simple Binds" which bind a single keypress to a series of one or more slash commands to be executed sequentially;  "Complex Binds" which can be thought of as a series of Simple Binds executed in rotation on multiple presses of a keybind; and "Buffer Binds" which can set up a keybind to buff each of your teammates and pets with one or more buffs using repeated presses of a single key per target.
 
