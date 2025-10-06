@@ -204,6 +204,33 @@ You can turn on or off whether team and/or pet binds are enabled at all, or just
 
 <img alt="image" src="https://github.com/user-attachments/assets/eeb67dcc-5835-464e-b36b-c17ddcc5cde2" />
 
-Go ahead and save your Profile, and let's try this out!  Write Binds, and load them into the game as usual.  Now, assuming you're not currently in a team,  it should be that pressing <kbd>ALT</kbd><kbd>F1</bkd> will select yourself, as team member 1, and then subsequent presses will apply your buffs, one at a time.  If you want to get into a team, you can test out that the other keys work for other team members.
+Go ahead and save your Profile, and let's try this out!  Write Binds, and load them into the game as usual.  Now, assuming you're not currently in a team,  it should be that pressing <kbd>ALT</kbd><kbd>F1</kbd> will select yourself, as team member 1, and then subsequent presses will apply your buffs, one at a time.  If you want to get into a team, you can test out that the other keys work for other team members.
 
 And that's Buffer Binds.  They can be useful for simplifying and clarifying power rotations for support and healing Archetypes.
+
+## Custom Bind Wizard
+
+The final style of Custom Bind is the Bind Wizard.  The idea here is to simplify creation of binds that <b>could</b> be done by-hand with Simple or Complex Binds, but that might be fiddly or complicated to set up initially.
+
+Currently the only Bind Wizard is the "Incarnate Set" Bind Wizard.  This Wizard allows you to select Incarnate Powers that you want to slot as a set.  Let's look at how that works.  Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which, again, currently has one Wizard to choose from:
+
+<img width="386" height="243" alt="image" src="https://github.com/user-attachments/assets/142bc432-a0d0-47a3-b960-b30b5ec90ca2" />
+
+Click the "Incarnate Powers Set" button, and you'll be prompted to give a name to the new bind you're creating.  Let's call it "DPS Raid Set" just as an example.  You should then see the new bind appear in the window, and the Incarnate Wizard dialog will open:
+
+<img alt="image" src="https://github.com/user-attachments/assets/ab245c29-8b4c-400b-bc15-55932686b2d0" />
+
+With this dialog, you can select powers for any or all Incarnate Slots.  Clicking on any slot will pop up the selection dialog for that slot.  In this dialog you can preview the effects of various powers.  Click "OK" to fill the slot with whatever power you are previewing.
+
+<img alt="image" src="https://github.com/user-attachments/assets/48532a37-6dd0-44ba-8a5f-27b20dff4b5a" />
+
+You can select "Disable Slot" from the left side of the dialog if you'd like the keybind to remove whatever power is in that slot.  Any slot that you don't configure will not be affected by the keybind.  After picking powers for some slots, the main dialog will look something like this:
+
+<img width="826" height="449" alt="image" src="https://github.com/user-attachments/assets/6d098a0f-696b-401d-a5aa-0ec708b32609" />
+
+In this case, the chosen powers will be slotted in the Alpha, Destiny, Lore, and Hybrid Slots.  The Interface Slot will be unaffected by the keybind and will remain in whatever state it started in.  The Judgement Slot will have its power removed, leaving nothing slotted there.  Let's go ahead and click "OK" to confirm the selections.
+
+
+
+
+
