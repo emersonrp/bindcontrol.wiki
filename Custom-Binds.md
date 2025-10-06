@@ -66,11 +66,11 @@ This command enables us to change the overall color of the game's windows and UI
 
 Go ahead and click "OK" to add this command.
 
-<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/2e8a3bae-7cce-4a3c-b8da-571e5cfd1379" />
+<img alt="image" src="https://github.com/user-attachments/assets/2e8a3bae-7cce-4a3c-b8da-571e5cfd1379" />
 
 Now we can see our three commands in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  We can also see the length of the Bind String.  This becomes an important consideration for very complicated binds, but we don't have to worry about it for this one.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
-<img width="1143" height="248" alt="image" src="https://github.com/user-attachments/assets/c70a5bf9-dca0-4740-9f53-adfc2181934a" />
+<img alt="image" src="https://github.com/user-attachments/assets/c70a5bf9-dca0-4740-9f53-adfc2181934a" />
 
 You can see that the PowerBinder field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder field at any point to edit your commands.
 
@@ -96,7 +96,7 @@ With these buttons, you can delete, rename, duplicate, or export a bind.  Instea
 
 And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder by clicking on the field in the new bind, and change around our three commands.
 
-<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/0b2eb368-13ac-4010-977a-507c174b8479" />
+<img alt="image" src="https://github.com/user-attachments/assets/0b2eb368-13ac-4010-977a-507c174b8479" />
 
 This should look familiar -- it's, of course, a duplicate of the existing bind's PowerBinder configuration.
 
@@ -108,7 +108,7 @@ You can select a command and click the "Edit" button to change it, or just doubl
 
 Once you're done, click "OK" and you should see the changes in the new bind.  Let's poke the "Bind Key" button, and assign it Ctrl-O.
 
-<img width="1106" height="244" alt="image" src="https://github.com/user-attachments/assets/6ecaaf67-38ea-4bff-af91-9dc7f4d9dcd1" />
+<img alt="image" src="https://github.com/user-attachments/assets/6ecaaf67-38ea-4bff-af91-9dc7f4d9dcd1" />
 
 Go ahead and save your Profile, "Write Binds," reload them into the game, and test it.  You should now be able to enter and exit Supergroup Mode, with the changes in costume and window color, with those two keybinds.
 
@@ -129,7 +129,7 @@ It might have occurred to you that for dropping in and out of Supergroup Mode, e
 
 Go ahead and poke the "New Complex Bind" button and name it "Supergroup Mode Toggle" and you'll see a new blank Complex Bind show up:
 
-<img width="1092" height="129" alt="image" src="https://github.com/user-attachments/assets/0600782a-1459-4206-8757-694311d49de8" />
+<img alt="image" src="https://github.com/user-attachments/assets/0600782a-1459-4206-8757-694311d49de8" />
 
 This should look familiar, but different.  New things to notice:
 
