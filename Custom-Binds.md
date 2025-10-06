@@ -230,7 +230,22 @@ You can select "Disable Slot" from the left side of the dialog if you'd like the
 
 In this case, the chosen powers will be slotted in the Alpha, Destiny, Lore, and Hybrid Slots.  The Interface Slot will be unaffected by the keybind and will remain in whatever state it started in.  The Judgement Slot will have its power removed, leaving nothing slotted there.  Let's go ahead and click "OK" to confirm the selections.
 
+Now, we have the configured Custom Bind in the list.  I've gone ahead and selected <kbd>CTRL</kbd><kbd>I</kbd> as the bindkey we're going to use:
 
+<img alt="image" src="https://github.com/user-attachments/assets/52adf88c-0c35-4f37-8113-61108f9e5fbe" />
 
+So now, save, Write Binds, and load the binds into the game.
 
+Pressing <kbd>CTRL</kbd><kbd>I</kbd> should do two things:  it will slot some subset of the powers you've selected, and will /tell you how many more times you need to press the key to finish the job.  For instance, if you select powers for all six slots, it could take three keypresses to get all of the powers slotted (this is due to limitations on the length of keybinds, coupled with the very long names of some Incarnate Powers).  Go ahead and press <kbd>CTRL</kbd><kbd>I</kbd> until the /tell feedback tells you "Set Loaded."  Check your Incarnate Powers, and you should see the configuration you've chosen.
 
+That's the Incarnate Set Wizard.  If you find yourself slotting different sets of Incarnate Powers for street sweeping versus Hamidon raiding, this could simplify your life a bit.
+
+## Import Custom Bind
+
+We noted above that you can export a Custom Bind with the bottom button to the right of it.  You can later use the "Import Custom Bind" button at the top-right of the window to load one of these files.  This can be used to copy complicated binds from one Profile to another, or even to share binds between BindControl users.  There's not really any UI to this apart from the "Save As" and "Load File" dialogs, so I've not added any screenshots.
+
+## That's it!
+
+So that's Custom Binds.  This page of BindControl is always a work in progress, so it's possible some of these instructions or screenshots are a bit stale, but hopefully you've found this tour useful and have some ideas about interesting binds you might want to cobble together using PowerBinder.
+
+Tinker, experiment, iterate!
