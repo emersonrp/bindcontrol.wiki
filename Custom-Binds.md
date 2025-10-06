@@ -192,5 +192,13 @@ Below that, you can see another line, starting with "On buff, tell:" -- these fi
 
 Also take note of the "Add Buff" button below the "On buff, tell:" text.  You can add as many buffs to the rotation as you like.  Each one will require an addition press of a target's bound key.  Let's add one more buff, just to show how that looks.  Poke the "Add Buff" button, and fill out the new line with any /tell configuration you might want, and pick a buff power for it.  It should look something like this (note that since we're using my stalker, the power picks are stupid and not buffs, but the idea should be pretty clear):
 
+<img alt="image" src="https://github.com/user-attachments/assets/b2c7063f-b489-4819-bc01-4d86a3d0ddcd" />
 
+Also note that the second buff, as well as any further ones, have a red "X" to the right to delete that buff from the rotation completely.
+
+So new we have a buff rotation, then what do we do with it?  Now it's time to assign buff keys to teammates and/or pets:
+
+<img width="761" height="198" alt="image" src="https://github.com/user-attachments/assets/8c70c357-a4d9-40ca-9617-44191f8b5348" />
+
+You can turn on or off whether team and/or pet binds are enabled at all, or just don't assign any of them that you don't want to use.  Let's go ahead and assign ALT + the function keys to your teammates.  Poke the first teammate button, and in the KeySelect dialog that comes up, type <key>ALT</key><key>F1</key>, then click "OK" to close the dialog.  Go ahead and fill out the rest of the team buttons with <key>F2</key> - <key>F8</key>.
 
