@@ -176,7 +176,7 @@ To do this with Complex Binds, you'd need to make up to fourteen different separ
 
 Let's go ahead and look at the interface for creating a Buffer Bind set.  Click on the "New Buffer Bind" button, and enter a name for your new bind, like "Pre-Combat Buffing" -- a new Buffer Bind set will be added to your Custom Binds list:
 
-![image](https://github.com/user-attachments/assets/8405f180-2e86-49de-9f88-02203db501f2)
+<img alt="image" src="https://github.com/user-attachments/assets/f4d68539-7724-4e6d-9af3-58fd3341e772" />
 
 There's a lot going on there, but let's take it a bit at a time.
 
