@@ -147,13 +147,13 @@ We're not wanting to do anything too crazy, though.  Let's replicate the functio
 
 Now, the magic.  Click the "Add Step..." button, and a "Step 2" line should appear:
 
-![image](https://github.com/user-attachments/assets/5efb29a4-e0dc-4a74-ba35-6965f9d86db3)
+<img width="1104" height="167" alt="image" src="https://github.com/user-attachments/assets/8b0dcc5e-b739-4c4d-825f-2b8b7658bc33" />
 
 Click on the second step's PowerBinder button, and configure it like your second Simple Bind.
 
 Now, all that's left is to give it a keybinding and try it out.  Poke the Bind Key button, and let's select Ctrl-T for this one.
 
-![image](https://github.com/user-attachments/assets/b93bce34-da40-465e-8d58-4e41a119e399)
+<img width="1098" height="160" alt="image" src="https://github.com/user-attachments/assets/1108d0fa-cad4-4c52-b134-b378d16ff1e4" />
 
 Go ahead and save your Profile (save early, save often), Write Binds, and load it into the game.
 
