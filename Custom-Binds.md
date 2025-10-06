@@ -129,21 +129,21 @@ It might have occurred to you that for dropping in and out of Supergroup Mode, e
 
 Go ahead and poke the "New Complex Bind" button and name it "Supergroup Mode Toggle" and you'll see a new blank Complex Bind show up:
 
-![image](https://github.com/user-attachments/assets/5d3dc595-ed1d-4527-9d22-571c6bf2813f)
+<img width="1092" height="129" alt="image" src="https://github.com/user-attachments/assets/0600782a-1459-4206-8757-694311d49de8" />
 
 This should look familiar, but different.  New things to notice:
 
 * The contents field is labeled "Step 1"
-* The contents field has a red "X" deletion button next to the PowerBinder button
+* The contents field has buttons to the right of the PowerBinder field: up, down, and duplicate.
 * There is a new "Add Step..." button at the bottom of the bind.
 
 Complex binds have one or more steps (usually more, as a one-step Complex Bind might as well be a Simple Bind).  Each step is a complete and separate PowerBinder configuration.  The entire Complex Bind, however, has just one Bind Key.
 
 When the Bind Key is pressed for the first time, Step 1 will execute.  When it's pressed the next time, the next step will execute.  This will continue, one step per press of the keybind until it gets to the end.  At that point, it wraps around back to the first step.  This can be leveraged to make quite interesting and complicated behavior.
 
-We're not wanting to do anything too crazy, though.  Let's replicate the functionality of our two Simple Binds in this Complex Bind.  Go ahead and poke the PowerBinder button, and set up the resulting PowerBinder dialog like you did the first Simple Bind.  When you're done and close PowerBinder, you should see this:
+We're not wanting to do anything too crazy, though.  Let's replicate the functionality of our two Simple Binds in this Complex Bind.  Go ahead and poke the PowerBinder field, and set up the resulting PowerBinder dialog like you did the first Simple Bind.  When you're done and close PowerBinder, you should see this:
 
-![image](https://github.com/user-attachments/assets/5427148f-4f74-4e92-9574-ecc33a911999)
+<img width="1101" height="132" alt="image" src="https://github.com/user-attachments/assets/b1423883-4082-4d05-b633-bb94be505467" />
 
 Now, the magic.  Click the "Add Step..." button, and a "Step 2" line should appear:
 
