@@ -48,15 +48,15 @@ You'll see that PowerBinder has added a step to the list:
 
 <img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/cc3e027d-ed32-4469-8d68-85210035eb6c" />
 
-The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmodeset 1" but let's add a couple more commands to make it interesting.  Click the "Add Command" picker again, and this time, adain from the "Social" submenu, select "Costume Change."  For this step, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
+The read-only text field at the bottom shows what the contents of the keybind will be once PowerBinder is closed.  Currently it just contains the one command "sgmodeset 1" but let's add a couple more commands to make it interesting.  Click the "Add Command" picker again, and this time, again from the "Social" submenu, select "Costume Change."  For this command, you can select which of your character's costumes you'd like to switch to, and specify an optional costume-change emote:
 
 ![image](https://github.com/user-attachments/assets/d9f38697-a249-4d8e-9979-d1bade4a361b)
 
-Let's change to our fourth costume, and use the "Fireworks" emote.  Set up the pickers appropriately, and click "OK" to add the step.
+Let's change to our fourth costume, and use the "Fireworks" emote.  Set up the pickers appropriately, and click "OK" to add the command.
 
-![image](https://github.com/user-attachments/assets/d35eddd9-b49b-4abb-9d2e-58f530fa2083)
+<img width="657" height="580" alt="image" src="https://github.com/user-attachments/assets/686289ad-7a98-43e7-ab3c-78fde2b34510" />
 
-Now we see the two steps we've added in the list.  The buttons on the right side of the dialog let you delete steps, move them up or down in the sequence, and edit the ones that are configurable.  Let's add one more step before we finish with PowerBinder.  Once more, click the "Add Step" picker, and choose "Window Color."  You should see a color-picking dialog:
+Now we see the two commands we've added in the list.  The buttons on the right side of the dialog let you delete commands, move them up or down in the sequence, and edit the ones that are configurable.  Let's add one more command before we finish with PowerBinder.  Once more, click the "Add Step" picker, and from the "Graphics / UI" submenu, choose "Window Color."  You should see a color-picking dialog:
 
 ![image](https://github.com/user-attachments/assets/7e571651-c1cc-4679-84e2-7b88afe6f5db)
 
