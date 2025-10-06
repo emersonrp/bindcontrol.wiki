@@ -70,11 +70,9 @@ Go ahead and click "OK" to add this command.
 
 Now we can see our three commands in the list.  At the bottom, the Bind String is displayed: "sgmodeset 1$$cce 3 CCFireworks$$windowcolor 0 255 0 255" -- this is the actual set of commands that will be run when we press our Bind Key.  We can also see the length of the Bind String.  This becomes an important consideration for very complicated binds, but we don't have to worry about it for this one.  Let's go ahead and set that up and try it out.  Click "OK" on PowerBinder to get back to the Custom Binds tab.
 
-![image](https://github.com/user-attachments/assets/848bed21-38bf-4331-a718-6815f346ddda)
+<img width="1143" height="248" alt="image" src="https://github.com/user-attachments/assets/c70a5bf9-dca0-4740-9f53-adfc2181934a" />
 
-You can see that the Bind Contents field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder button at any point to edit your steps.
-
-_**<sup>(NOTE: you can edit the Bind Contents field directly.  This is intentional, but not recommended -- any changes you make to the field will be overwritten the next time you open PowerBinder.  A future release of BindControl will make this field read-only.)</sup>**_
+You can see that the PowerBinder field now contains the commands we set up with PowerBinder.  You can click on the PowerBinder field at any point to edit your commands.
 
 The only thing left to do is set up a Bind Key.  Let's make this Simple Bind use Ctrl-S -- go ahead and click the Bind Key Button, and hit <kbd>CTRL</kbd><kbd>S</kbd>.  Click "OK" and you should be ready to try out your bind!
 
@@ -90,13 +88,13 @@ And now, let's try it out!  In-game, hit <kbd>CTRL</kbd><kbd>S</kbd>.  Your char
 
 We have an exciting and fun way to get into Supergroup Mode now, but eventually we'll want to get back into normal mode.  Let's make another Simple Bind to change us back.  First, though, take a look at the buttons to the right of our new Simple Bind:
 
-![image](https://github.com/user-attachments/assets/d0bd354e-8dc3-4b3c-b9e4-f90a9d1642fc)
+<img width="41" height="112" alt="image" src="https://github.com/user-attachments/assets/a75720d4-cb72-4380-84cb-40fd78b0296e" />
 
-With these buttons, you can delete, rename, or duplicate a bind.  Instead of starting a new bind from scratch, let's click the bottom button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
+With these buttons, you can delete, rename, duplicate, or export a bind.  Instead of starting a new bind from scratch, let's click the third button to duplicate this bind.  You'll be prompted to name the new bind -- let's call it "Exit Supergroup Mode."
 
 ![image](https://github.com/user-attachments/assets/d2586071-cbee-4236-82b5-395d03fd6690)
 
-And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder using the "gear" icon, and change around our three steps.
+And just like that, we have two Simple Binds.  BindControl will leave the Bind Key blank when it duplicates a bind, so we'll need to assign that later, but first, let's open PowerBinder by clicking on the field in the new bind, and change around our three commands.
 
 ![image](https://github.com/user-attachments/assets/3566dd72-ae9d-4ad4-bb73-df7d1cede74f)
 
