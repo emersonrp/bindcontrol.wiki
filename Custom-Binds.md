@@ -34,7 +34,7 @@ _**<sup>(NOTE: One thing to know right up front -- a given keybind can only acti
 
 So let's take a look at it.  Go ahead and poke the PowerBinder text field to open PowerBinder:
 
-![image](https://github.com/user-attachments/assets/7172179f-b451-4180-b833-203420104da2)
+<img width="657" height="580" alt="PowerBinder" src="https://github.com/user-attachments/assets/3b917c06-cf73-4f09-bb11-03f7729f5c7f" />
 
 The PowerBinder dialog consists of a list of steps to be performed when the Bind Key is pressed.  You can add any number of steps, within certain limits imposed by the game.  Our bind is going to be for the purpose of entering Supergroup Mode with flair and panache, so let's start adding some steps.
 
