@@ -14,11 +14,11 @@ Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is 
 
 Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
 
-<img width="986" height="993" alt="BCProfile" src="https://github.com/user-attachments/assets/59646231-39f4-483c-9135-9875debbe5f2" />
+<img alt="BCProfile" src="https://github.com/user-attachments/assets/59646231-39f4-483c-9135-9875debbe5f2" />
 
 You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Blaster Hero, with Archery and Atomic Manipulation.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately.
 
-<img width="986" height="993" alt="BCProfile2" src="https://github.com/user-attachments/assets/2d0d2b14-5640-4723-803f-bfaa1980e3fb" />
+<img alt="BCProfile2" src="https://github.com/user-attachments/assets/2d0d2b14-5640-4723-803f-bfaa1980e3fb" />
 
 Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd><kbd>S</kbd> (<kbd>Cmd</kbd><kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
@@ -27,7 +27,7 @@ Go ahead and save the profile now, either from the "Profile" menu at the top, or
 
 Let's start out by checking a couple of things we want set up correctly from the get-go.  From the "Profile" menu, select the "Preferences" menu item:
 
-<img width="509" height="425" alt="Untitled" src="https://github.com/user-attachments/assets/6cef93cd-0208-4ab5-86c6-e1fe9ba685de" />
+<img alt="Preferences Dialog" src="https://github.com/user-attachments/assets/6cef93cd-0208-4ab5-86c6-e1fe9ba685de" />
 
 The top three entries have to do with your Homecoming and/or Rebirth installation.  These are used to install popmenus, either from the Popmenu Editor, or as a feature of some of the keybind schemes.  These settings are optional, but if you try to use a feature of BindControl that requires them, you'll get a warning if they're not set up as needed.
 
