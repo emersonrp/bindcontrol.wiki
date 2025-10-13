@@ -224,7 +224,7 @@ Click the "Escape Configurator" button, and you'll be prompted to give this bind
 
 <img alt="Escape Configurator" src="https://github.com/user-attachments/assets/82dd640c-3635-4231-913c-119553f8635b" />
 
-With this dialog, you can select any number of actions that will be taken when you press the <kbd>ESCAPE</kbd> key.  The "Help" button will show more details on what each function does.  Each function that you select will be executed every time you press <kbd>ESCAPE</kbd>.  It's unlikely that you want all or even many of these at once, but they're available if you want them.  One combination that makes <kbd>ESCAPE</kbd> work more like other games is "Unselect" and "Close All Windows" -- go ahead and select those two and click the "OK" button.  You should see your new bind in the list now:
+With this dialog, you can select any number of actions that will be taken when you press the <kbd>ESCAPE</kbd> key.  The "Help" button will show more details on what each function does.  Each function that you select will be executed every time you press <kbd>ESCAPE</kbd>.  It's unlikely that you want all or even many of these at once, but you should experiment to see what suits you.  One combination that makes <kbd>ESCAPE</kbd> work more like other games is "Unselect" and "Close All Windows" -- go ahead and select those two and click the "OK" button.  You should see your new bind in the list now:
 
 <img alt="Escape Bind" src="https://github.com/user-attachments/assets/52e10802-8f49-4298-8c87-834fa23d4eec" />
 
