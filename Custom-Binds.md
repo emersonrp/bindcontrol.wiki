@@ -212,11 +212,29 @@ And that's Buffer Binds.  They can be useful for simplifying and clarifying powe
 
 The final style of Custom Bind is the Bind Wizard.  The idea here is to simplify creation of binds that <b>could</b> be done by-hand with Simple or Complex Binds, but that might be fiddly or complicated to set up initially.
 
-Currently the only option is the "Incarnate Set" Bind Wizard.  This Wizard allows you to select Incarnate Powers that you want to slot as a set.  Let's look at how that works.  Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which, again, currently has one Wizard to choose from:
+Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which currently has two Wizards to choose from:
 
-<img width="386" height="243" alt="image" src="https://github.com/user-attachments/assets/142bc432-a0d0-47a3-b960-b30b5ec90ca2" />
+<img width="386" height="243" alt="Bind Wizard" src="https://github.com/user-attachments/assets/357a842d-2a59-4cc6-884d-c7cf83eae331" />
 
-Click the "Incarnate Powers Set" button, and you'll be prompted to give a name to the new bind you're creating.  Let's call it "DPS Raid Set" just as an example.  You should then see the new bind appear in the window, and the Incarnate Wizard dialog will open:
+Let's go through each one.
+
+### Escape Configurator
+
+Click the "Escape Configurator" button, and you'll be prompted to give this bind a name.  You can only have one Escape Configurator set up per-Profile, so it's not unlikely you'd just name it "Escape" or something similar.  Go ahead and do that, and you'll be presented with a simple dialog:
+
+<img width="335" height="402" alt="Escape Configurator" src="https://github.com/user-attachments/assets/82dd640c-3635-4231-913c-119553f8635b" />
+
+With this dialog, you can select any number of actions that will be taken when you press the <kbd>ESCAPE</kbd> key.  There are tooltips if you hover each checkbox explaining them in greater detail.  Each function that you select will be executed every time you press <kbd>ESCAPE</kbd>.  It's unlikely that you want all or even many of these at once, but they're available here for you to customize.  One combination that makes <kbd>ESCAPE</kbd> work more like other games is "Unselect" and "Close All Windows" -- go ahead and select those two and click the "OK" button.  You should see your new bind in the list now:
+
+<img width="1118" height="159" alt="Escape Bind" src="https://github.com/user-attachments/assets/52e10802-8f49-4298-8c87-834fa23d4eec" />
+
+You can click the pane anywhere to re-open the dialog and reconfigure the bind.  The Key Select button is only informational;  you can't change it from "ESC" or clear it.
+
+That's all there is to the Escape Configurator.  Let's move on to the next Bind Wizard.
+
+### Incarnate Set
+
+Go ahead and click the "Launch Custom Bind Wizard" button at the top again.  This time, select the "Incarnate Powers Set" button, and again you'll be prompted to give a name to the new bind you're creating.  Let's call it "DPS Raid Set" just as an example.  You should then see the new bind appear in the window, and the Incarnate Wizard dialog will open:
 
 <img alt="image" src="https://github.com/user-attachments/assets/ab245c29-8b4c-400b-bc15-55932686b2d0" />
 
