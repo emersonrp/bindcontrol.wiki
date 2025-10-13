@@ -214,7 +214,7 @@ The final style of Custom Bind is the Bind Wizard.  The idea here is to simplify
 
 Go ahead and poke the "Launch Custom Bind Wizard" button at the top of the page.  You should see the Bind Wizard selection dialog, which currently has two Wizards to choose from:
 
-<img width="386" height="243" alt="Bind Wizard" src="https://github.com/user-attachments/assets/357a842d-2a59-4cc6-884d-c7cf83eae331" />
+<img alt="Bind Wizard" src="https://github.com/user-attachments/assets/357a842d-2a59-4cc6-884d-c7cf83eae331" />
 
 Let's go through each one.
 
@@ -222,11 +222,11 @@ Let's go through each one.
 
 Click the "Escape Configurator" button, and you'll be prompted to give this bind a name.  You can only have one Escape Configurator set up per-Profile, so it's not unlikely you'd just name it "Escape" or something similar.  Go ahead and do that, and you'll be presented with a simple dialog:
 
-<img width="335" height="402" alt="Escape Configurator" src="https://github.com/user-attachments/assets/82dd640c-3635-4231-913c-119553f8635b" />
+<img alt="Escape Configurator" src="https://github.com/user-attachments/assets/82dd640c-3635-4231-913c-119553f8635b" />
 
 With this dialog, you can select any number of actions that will be taken when you press the <kbd>ESCAPE</kbd> key.  There are tooltips if you hover each checkbox explaining them in greater detail.  Each function that you select will be executed every time you press <kbd>ESCAPE</kbd>.  It's unlikely that you want all or even many of these at once, but they're available here for you to customize.  One combination that makes <kbd>ESCAPE</kbd> work more like other games is "Unselect" and "Close All Windows" -- go ahead and select those two and click the "OK" button.  You should see your new bind in the list now:
 
-<img width="1118" height="159" alt="Escape Bind" src="https://github.com/user-attachments/assets/52e10802-8f49-4298-8c87-834fa23d4eec" />
+<img alt="Escape Bind" src="https://github.com/user-attachments/assets/52e10802-8f49-4298-8c87-834fa23d4eec" />
 
 You can click the pane anywhere to re-open the dialog and reconfigure the bind.  The Key Select button is only informational;  you can't change it from "ESC" or clear it.
 
