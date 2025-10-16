@@ -36,7 +36,7 @@ Most of the bottom of the page is dedicated to a tabbed interface allowing you t
 
 <img alt="No Binds" src="https://github.com/user-attachments/assets/d3b3ed87-aa59-46fe-b176-2a7df14f4229" />
 
-This is the default for a new Profile.  Selecting this tab means that no further binds will be added to your bindfiles beyond any that you set up in the Pet Names box at the top, the by-name selection binds and/or the "Rename Pets" bind.  If you don't want to do anything fancy, just select this tab and call it good.
+This is the default for a new Profile.  Selecting this tab means that no further binds will be added to your bindfiles beyond any that you set up in the Pet Names box at the top, that is to say, the by-name selection binds and/or the "Rename Pets" bind.  If you don't want to do anything fancy, just select this tab and call it good.
 
 #### Sandolphan Binds
 
