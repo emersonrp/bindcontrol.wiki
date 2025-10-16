@@ -27,3 +27,23 @@ There are two other things to notice on this page.
 First, the by-name selection keys along the bottom.  As you can see, I've filled them out with <kbd>F1</kbd> - <kbd>F6</kbd>.  These simply select your pets by name, as advertised.
 
 Second, the "Mastermind Level" slider at the bottom right.  This will configure the various binds to work with fewer pets if your Mastermind is of a lower level and doesn't have access to one or more of your possible pets yet.  If your Mastermind already has access to all possible pets, you can just leave this slider at the maximum and not think about it again.
+
+### Mastermind Bind Style
+
+Most of the bottom of the page is dedicated to a tabbed interface allowing you to choose one (or none) of the possible Mastermind bind styles.  Let's go over the styles one-by-one.  Note that selecting one of the tabs activates that bind style in your profile, and those binds will be written out to your bind files.
+
+#### No Binds
+
+<img alt="No Binds" src="https://github.com/user-attachments/assets/d3b3ed87-aa59-46fe-b176-2a7df14f4229" />
+
+This is the default for a new Profile.  Selecting this tab means that no further binds will be added to your bindfiles beyond any that you set up in the Pet Names box at the top, the by-name selection binds and/or the "Rename Pets" bind.  If you don't want to do anything fancy, just select this tab and call it good.
+
+#### Sandolphan Binds
+
+<img alt="Sandolphan Binds" src="https://github.com/user-attachments/assets/19abdf89-b914-4a65-9a71-833dff7d442e" />
+
+The Sandolphan binds have been around since City of Villains was in beta in about 2006.  They're a set of binds that are traditionally used with the number pad, and they let you select pets by power level, as well as individually with previous / next binds.  Once individual pets or groups are selected, additional binds let you give orders to the selected pets, including changing stances, attack, go-to, and stay.
+
+Note that the game only allows you to have one thing <b>targeted</b>, which is different from these binds' concept of what pets are <b>selected</b>.  Some of the binds will switch your target, usually if the selection command picks a single pet, but, for instance, "Select Minions" will prep all of your minions to accept orders from the binds without changing your target.
+
+Also of note:  the Sandolphan binds let you designate any combination of your pets to be <a href="https://homecoming.wiki/wiki/Mastermind_Strategy#Bodyguard"Bodyguards</a>, and to be set into Bodyguard Mode with a single keypress.  This is useful for high-damage situations where the Mastermind wants to spread the damage around instead of face-tanking it.
