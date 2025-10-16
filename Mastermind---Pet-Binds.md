@@ -62,4 +62,6 @@ The table in the center of the screen shows what the keys will do, alone and wit
 
 The qwy PetMouse binds are a later development from Homecoming Forums user qwy, offering a much simpler mouse-centric set of controls, and featuring an optional popmenu to get at deeper and more complicated functionality quickly and simply.  Selection and commands are done almost exclusively with the mouse, and the use of the <kbd>2</kbd> and <kbd>4</kbd> keys, as well as the accelerator keys that are part of the popmenu, mean that it's possible to do most of what a Mastermind wants in the course of normal gameplay while rarely moving their hands from the <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> home position and the mouse.
 
+The "Install Popmenu" button at the top will be available if you have set up your Game Directory correctly in the Preferences Dialog.  Installing and using the Popmenu is <b>highly</b> recommended, as it makes lots of extra functionality quickly and readily available, so going to the Preferences Dialog and setting up your Game Directory is a worthwhile exercise.
+
 Although it's possible to rebind this scheme to whatever keybinds you like, the default ones are highly recommended, at least to get used to the system at first.
