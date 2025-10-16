@@ -42,8 +42,24 @@ This is the default for a new Profile.  Selecting this tab means that no further
 
 <img alt="Sandolphan Binds" src="https://github.com/user-attachments/assets/19abdf89-b914-4a65-9a71-833dff7d442e" />
 
-The Sandolphan binds have been around since City of Villains was in beta in about 2006.  They're a set of binds that are traditionally used with the number pad, and they let you select pets by power level, as well as individually with previous / next binds.  Once individual pets or groups are selected, additional binds let you give orders to the selected pets, including changing stances, attack, go-to, and stay.
+The Sandolphan binds have been around since City of Villains was in beta in about 2006.  They're a set of binds that are traditionally used with the number pad, and they let you select pets by power level, as well as individually with previous / next binds.  Once individual pets or groups are selected, additional binds let you give orders to the selected pets, including changing stances, attack, go-to, and stay.  The pets can optionally give feedback on these selections and commands via one of several channels, and their chattiness can be toggle with a keybind.
 
 Note that the game only allows you to have one thing <b>targeted</b>, which is different from these binds' concept of what pets are <b>selected</b>.  Some of the binds will switch your target, usually if the selection command picks a single pet, but, for instance, "Select Minions" will prep all of your minions to accept orders from the binds without changing your target.
 
-Also of note:  the Sandolphan binds let you designate any combination of your pets to be <a href="https://homecoming.wiki/wiki/Mastermind_Strategy#Bodyguard">Bodyguards</a>, and to be set into Bodyguard Mode with a single keypress.  This is useful for high-damage situations where the Mastermind wants to spread the damage around instead of face-tanking it.
+Also of note:  the Sandolphan binds let you designate any combination of your pets to be <a href="https://homecoming.wiki/wiki/Mastermind_Strategy#Bodyguard">Bodyguards</a>, and to be set into Bodyguard Mode (Defensive / Follow) with a single keypress.  This is useful for high-damage situations where the Mastermind wants to spread the damage around instead of face-tanking it.
+
+#### qwy Numpad Binds
+
+<img alt="qwy Numpad Binds" src="https://github.com/user-attachments/assets/e4c0465f-b026-4eaa-b51d-7a6434539db7" />
+
+The qwy Numpad Binds are an evolution of the Sandolphan binds, posted to the Homecoming Forums in 2020 by user qwy.  They offer very fine-grained and powerful control of individual pets and groups using the number pad plus the various mod keys.  Because of the complexity of the system, BindControl doesn't allow arbitrary customization of the bind keys.
+
+The table in the center of the screen shows what the keys will do, alone and with the various mod keys.  The selector across the top will just change the informational table to show the slightly different effects / commands that the keys have depending on which pets are selected.
+
+#### qwy PetMouse Binds
+
+<img alt="qwy PetMouse Binds" src="https://github.com/user-attachments/assets/906ac626-b184-4e8d-996c-fe5c9c02730d" />
+
+The qwy PetMouse binds are a later development from Homecoming Forums user qwy, offering a much simpler mouse-centric set of controls, and featuring an optional popmenu to get at deeper and more complicated functionality quickly and simply.  Selection and commands are done almost exclusively with the mouse, and the use of the <kbd>2</kdb> and <kbd>4</kbd> keys, as well as the accelerator keys that are part of the popmenu, mean that it's possible to do almost anything a Mastermind wants in the course of normal gameplay without moving their hands from the <kdb>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> home position and the mouse.
+
+Although it's possible to rebind this scheme to whatever keybinds you like, the default ones are highly recommended, at least to get used to the system at first.
