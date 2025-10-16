@@ -46,4 +46,4 @@ The Sandolphan binds have been around since City of Villains was in beta in abou
 
 Note that the game only allows you to have one thing <b>targeted</b>, which is different from these binds' concept of what pets are <b>selected</b>.  Some of the binds will switch your target, usually if the selection command picks a single pet, but, for instance, "Select Minions" will prep all of your minions to accept orders from the binds without changing your target.
 
-Also of note:  the Sandolphan binds let you designate any combination of your pets to be <a href="https://homecoming.wiki/wiki/Mastermind_Strategy#Bodyguard"Bodyguards</a>, and to be set into Bodyguard Mode with a single keypress.  This is useful for high-damage situations where the Mastermind wants to spread the damage around instead of face-tanking it.
+Also of note:  the Sandolphan binds let you designate any combination of your pets to be <a href="https://homecoming.wiki/wiki/Mastermind_Strategy#Bodyguard">Bodyguards</a>, and to be set into Bodyguard Mode with a single keypress.  This is useful for high-damage situations where the Mastermind wants to spread the damage around instead of face-tanking it.
