@@ -20,7 +20,7 @@ Let's look at what that might look like:
 
 As you can see, we renamed one of the Soldiers to "Grunt" and one of the Spec Ops to "Spy" and now none of the fields is red.  Success!
 
-<b>BUT</b> you still need to rename your pets in-game to match.  You can do this by hand if you like.  If you're like me, thought, and like automating things, you can select a keybind that will do the renaming for you.  As you can see, I've picked <kbd>SHIFT</kbd><kbd>R</kbd> as the "Rename Pets" key.  Now, once I've written my binds out and loaded them in-game, all I have to do is summon all of my pets (very important), and then press <kbd>SHIFT</kbd><kbd>R</kbd> and they'll all be instantly named to match your BindControl configuration.  Again, this is just a convenience, and you can do the renaming by hand if you prefer.
+<b>BUT</b> you still need to rename your pets in-game to match.  You can do this by hand if you like.  If you're like me, though, and like automating things, you can select a keybind that will do the renaming for you.  As you can see, I've picked <kbd>SHIFT</kbd><kbd>R</kbd> as the "Rename Pets" key.  Now, once I've written my binds out and loaded them in-game, all I have to do is summon all of my pets (very important), and then press <kbd>SHIFT</kbd><kbd>R</kbd> and they'll all be instantly named to match your BindControl configuration.  Again, this is just a convenience, and you can do the renaming by hand if you prefer.
 
 There are two other things to notice on this page.
 
