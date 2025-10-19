@@ -16,7 +16,7 @@ Server selects whether you're on Homecoming or Rebirth.  This affects Archetype 
 
 ## Powers Box
 
-<img width="439" height="274" alt="image" src="https://github.com/user-attachments/assets/9fa29842-f119-478b-b9b2-01467215d624" />
+<img src="https://github.com/user-attachments/assets/200f8d53-d8e0-4f26-87a2-f5795ea3a44a" />
 
 The Powers box is where you set up the basic information about the character this Profile is being used for.
 
