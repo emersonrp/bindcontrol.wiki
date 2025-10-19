@@ -18,7 +18,7 @@ Server selects whether you're on Homecoming or Rebirth.  This affects Archetype 
 
 <img src="https://github.com/user-attachments/assets/200f8d53-d8e0-4f26-87a2-f5795ea3a44a" />
 
-The Powers box is where you set up the basic information about the character this Profile is being used for.
+The Powers box is where you select what powersets are available to the character this Profile is being used for.
 
 * The "Primary" and "Secondary" pickers set up which powers are available in the deeper parts of the BindControl UI, as well as various defaults for Mastermind pets and so forth.
 * Similarly, the "Epic" and "Power Pool" pickers help BindControl decide what powers to make available for binding.  The "Power Pool" pickers don't all need to be filled in, of course, if your character doesn't have four Power Pools -- just set it up to match your actual power picks.
