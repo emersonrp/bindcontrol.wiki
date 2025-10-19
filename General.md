@@ -22,6 +22,7 @@ The Powers box is where you set up the basic information about the character thi
 
 * The "Primary" and "Secondary" pickers also inform which powers are available in the deeper parts of the BindControl UI, as well as setting up various defaults for Mastermind pets and so forth.
 * Similarly, the "Epic" and "Power Pool" pickers help BindControl decide what powers to make available for binding.  The "Power Pool" pickers don't all need to be filled in, of course, if your character doesn't have four Power Pools -- just set it up to match your actual power picks.
+* The small buttons to the right of the pickers allow you to select specifically which powers your character has taken from each powerset.  This will inform the user interface in several places in BindControl, but is completely optional -- if you leave the lists unchecked, BindControl will act as though you have every power in the powerset.
 
 ## Typing Notifier
 
