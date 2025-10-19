@@ -4,7 +4,7 @@ If you started with the [Getting Started with Bindcontrol](https://github.com/em
 
 ## Top Bar
 
-<img width="877" height="66" alt="image" src="https://github.com/user-attachments/assets/d22c2bf9-4ef7-444f-af49-3fdd113d33c2" />
+<img src="https://github.com/user-attachments/assets/d22c2bf9-4ef7-444f-af49-3fdd113d33c2" />
 
 The top bar is where you set up the most basic information about the character this Profile is for.  You can choose the character's Alignment, Origin, Archetype, and what Server you're playing on.
 
