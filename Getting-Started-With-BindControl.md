@@ -14,11 +14,11 @@ Click on "Start New Profile."  It'll ask you for a Profile name -- a Profile is 
 
 Let's start simple, and name the Profile after one of your characters.  For purposes of this document, I'm going to use "Grarr" -- my stalker from back in the day.  Enter the name, and after a short delay you'll see the BindControl UI, showing the "General" tab.
 
-<img alt="BCProfile" src="https://github.com/user-attachments/assets/59646231-39f4-483c-9135-9875debbe5f2" />
+<img alt="BindControl General Tab" src="https://github.com/user-attachments/assets/658517db-b8f7-4cde-a588-3b3a64f7d17e" />
 
 You can see that BindControl has loaded a few default settings, and left many open for you to set.  Your character is likely showing as a Magic Blaster Hero, with Archery and Atomic Manipulation.  You'll want to change these to the correct settings for your character.  Set up the Alignment, Origin, Archetype, and the various powersets and power pools appropriately.
 
-<img alt="BCProfile2" src="https://github.com/user-attachments/assets/2d0d2b14-5640-4723-803f-bfaa1980e3fb" />
+<img alt="BindControl Main Interface" src="https://github.com/user-attachments/assets/a194257d-2577-4738-81bc-9b37705c488d" />
 
 Go ahead and save the profile now, either from the "Profile" menu at the top, or via <kbd>Ctrl</kbd><kbd>S</kbd> (<kbd>Cmd</kbd><kbd>S</kbd> on MacOS).  Let's go see what all BindControl has to offer us!
 
