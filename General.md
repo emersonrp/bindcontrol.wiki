@@ -1,4 +1,4 @@
-<img width="986" height="993" alt="BCProfile2" src="https://github.com/user-attachments/assets/7ee79d36-c556-4b1b-bbea-2bbe6f76e45e" />
+<img src="https://github.com/user-attachments/assets/e8367493-f880-4c4a-ace6-3e15ba8b7fd2" />
 
 If you started with the [Getting Started with Bindcontrol](https://github.com/emersonrp/bindcontrol/wiki/Getting-Started-With-BindControl) guide, you've seen the General tab already, but let's go over it in more depth.
 
